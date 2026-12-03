@@ -1,0 +1,338 @@
+key,name,station,fuel,region,capacity_mw,lat,lng,location_source
+BW04,"Bayswater Power Station, unit BW04",Bayswater Power Station,Black coal,NSW1,660.0,-32.39526,150.94914,GA Major Power Stations: Bayswater
+BW01,"Bayswater Power Station, unit BW01",Bayswater Power Station,Black coal,NSW1,660.0,-32.39526,150.94914,GA Major Power Stations: Bayswater
+ER03,"Eraring Power Station, unit ER03",Eraring Power Station,Black coal,NSW1,720.0,-33.06174,151.52234,GA Major Power Stations: Eraring
+ER02,"Eraring Power Station, unit ER02",Eraring Power Station,Black coal,NSW1,720.0,-33.06174,151.52234,GA Major Power Stations: Eraring
+MP1,"Mt Piper Power Station, unit MP1",Mt Piper Power Station,Black coal,NSW1,700.0,-33.35888,150.03133,GA Major Power Stations: Mt Piper
+ER04,"Eraring Power Station, unit ER04",Eraring Power Station,Black coal,NSW1,720.0,-33.06174,151.52234,GA Major Power Stations: Eraring
+LOYYB2,"Loy Yang B Power Station, unit LOYYB2",Loy Yang B Power Station,Brown coal,VIC1,500.0,-38.25643,146.58638,GA Major Power Stations: Loy Yang B
+LOYYB1,"Loy Yang B Power Station, unit LOYYB1",Loy Yang B Power Station,Brown coal,VIC1,500.0,-38.25643,146.58638,GA Major Power Stations: Loy Yang B
+MPP_2,"Millmerran Power Plant, unit MPP_2",Millmerran Power Plant,Black coal,QLD1,426.0,-27.96153,151.27896,GA Major Power Stations: Millmerran
+LYA2,"Loy Yang A Power Station, unit LYA2",Loy Yang A Power Station,Brown coal,VIC1,530.0,-38.25359,146.57457,GA Major Power Stations: Loy Yang A
+LYA4,"Loy Yang A Power Station, unit LYA4",Loy Yang A Power Station,Brown coal,VIC1,560.0,-38.25359,146.57457,GA Major Power Stations: Loy Yang A
+VP6,"Vales Point ""B"" Power Station, unit VP6","Vales Point ""B"" Power Station",Black coal,NSW1,660.0,-33.16073,151.54315,GA Major Power Stations: Vales Point B
+VP5,"Vales Point ""B"" Power Station, unit VP5","Vales Point ""B"" Power Station",Black coal,NSW1,660.0,-33.16073,151.54315,GA Major Power Stations: Vales Point B
+YWPS1,"Yallourn 'W' Power Station, unit YWPS1",Yallourn 'W' Power Station,Brown coal,VIC1,360.0,-38.177,146.34279,GA Major Power Stations: Yallourn
+CPP_3,"Callide C Nett Off, unit CPP_3",Callide C Nett Off,Black coal,QLD1,466.0,-24.34493,150.61819,GA Major Power Stations: Callide C
+CPP_4,"Callide C Nett Off, unit CPP_4",Callide C Nett Off,Black coal,QLD1,420.0,-24.34493,150.61819,GA Major Power Stations: Callide C
+YWPS2,"Yallourn 'W' Power Station, unit YWPS2",Yallourn 'W' Power Station,Brown coal,VIC1,360.0,-38.177,146.34279,GA Major Power Stations: Yallourn
+STAN-3,"Stanwell Power Station, unit STAN-3",Stanwell Power Station,Black coal,QLD1,365.0,-23.50971,150.31947,GA Major Power Stations: Stanwell
+STAN-1,"Stanwell Power Station, unit STAN-1",Stanwell Power Station,Black coal,QLD1,365.0,-23.50971,150.31947,GA Major Power Stations: Stanwell
+STAN-2,"Stanwell Power Station, unit STAN-2",Stanwell Power Station,Black coal,QLD1,365.0,-23.50971,150.31947,GA Major Power Stations: Stanwell
+CALL_B_2,"Callide Power Station, unit CALL_B_2",Callide Power Station,Black coal,QLD1,350.0,-24.34487,150.61976,GA Major Power Stations: Callide B (manual match)
+CALL_B_1,"Callide Power Station, unit CALL_B_1",Callide Power Station,Black coal,QLD1,350.0,-24.34487,150.61976,GA Major Power Stations: Callide B (manual match)
+MACARTH1,Macarthur Wind Farm,Macarthur Wind Farm,Wind,VIC1,420.0,-38.00643,142.18648,GA Major Power Stations: Macarthur Wind Farm
+TARONG#2,"Tarong Power Station, unit TARONG#2",Tarong Power Station,Black coal,QLD1,350.0,-26.78575,151.91717,GA Major Power Stations: Tarong
+TNPS1,Tarong North Power Station,Tarong North Power Station,Black coal,QLD1,443.0,-26.77575,151.91461,GA Major Power Stations: Tarong North
+TARONG#4,"Tarong Power Station, unit TARONG#4",Tarong Power Station,Black coal,QLD1,350.0,-26.78575,151.91717,GA Major Power Stations: Tarong
+TARONG#1,"Tarong Power Station, unit TARONG#1",Tarong Power Station,Black coal,QLD1,350.0,-26.78575,151.91717,GA Major Power Stations: Tarong
+GSTONE5,"Gladstone Power Station, unit GSTONE5",Gladstone Power Station,Black coal,QLD1,280.0,-23.85074,151.21866,GA Major Power Stations: Gladstone
+SNOWYP,Tumut 3 Pumps,Tumut 3 Pumps,Hydro,NSW1,600.0,-35.6112,148.29169,GA Major Power Stations: Tumut 3
+GSTONE3,"Gladstone Power Station, unit GSTONE3",Gladstone Power Station,Black coal,QLD1,280.0,-23.85074,151.21866,GA Major Power Stations: Gladstone
+GSTONE1,"Gladstone Power Station, unit GSTONE1",Gladstone Power Station,Black coal,QLD1,280.0,-23.85074,151.21866,GA Major Power Stations: Gladstone
+STAN-4,"Stanwell Power Station, unit STAN-4",Stanwell Power Station,Black coal,QLD1,365.0,-23.50971,150.31947,GA Major Power Stations: Stanwell
+RYEPARK1,Rye Park Renewable Energy,Rye Park Renewable Energy,Wind,NSW1,396.0,-34.76893,149.0106,GA Major Power Stations: Rye Park Wind Farm
+WDGPH1,Western Downs GPH,Western Downs GPH,Solar,QLD1,501.0,-26.95217,150.69364,GA Major Power Stations: Western Downs
+WTAHB1,Waratah Super Battery,Waratah Super Battery,Battery,NSW1,1095.84,-33.21168,151.54184,GA Major Power Stations: Munmorah (manual match)
+ERB01,Eraring Battery Energy Storage System,Eraring Battery Energy Storage System,Battery,NSW1,614.6,-33.06174,151.52234,GA Major Power Stations: Eraring
+ORABESS1,Orana BESS,Orana BESS,Battery,NSW1,439.0,-32.52716,148.96317,"GA Substations: Wellington (connection substation, approximate)"
+MOORAWF1,Moorabool Wind Farm,Moorabool Wind Farm,Wind,VIC1,312.0,-37.65497,144.19131,GA Major Power Stations: Moorabool North Wind Farm (manual match)
+MUSSELR1,Musselroe Wind Farm,Musselroe Wind Farm,Wind,TAS1,168.0,-40.7798,148.00974,GA Major Power Stations: Musselroe
+TUMUT3,Tumut 3 Power Station,Tumut 3 Power Station,Hydro,NSW1,1500.0,-35.6112,148.29169,GA Major Power Stations: Tumut 3
+BRYB1WF1,Berrybank Wind Farm,Berrybank Wind Farm,Wind,VIC1,180.6,-37.88634,143.45355,GA Major Power Stations: Berrybank Wind Farm
+MCINTYR1,MacIntyre Wind Farm,MacIntyre Wind Farm,Wind,QLD1,923.0,-28.43203,151.61405,GA Major Power Stations: Macintyre Wind Farm
+GULLRWF1,"Gullen Range Wind Farm, unit GULLRWF1",Gullen Range Wind Farm,Wind,NSW1,165.0,-34.69036,149.48412,GA Major Power Stations: Gullen Range Wind Farm
+GPWFEST3,"Golden Plains Wind Farm East, unit GPWFEST3",Golden Plains Wind Farm East,Wind,VIC1,248.0,-37.97009,143.77798,GA Major Power Stations: Golden Plains Wind Farm - East
+WOLARSF1,Wollar Solar Farm,Wollar Solar Farm,Solar,NSW1,324.0,-32.40839,149.94255,GA Major Power Stations: Wollar Solar Farm
+RYANCWF1,Ryan Corner Wind Farm,Ryan Corner Wind Farm,Wind,VIC1,218.4,-38.28681,142.12632,GA Major Power Stations: Ryan Corner Wind Farm
+LI_WY_CA,Catagunya / Liapootah / Wayatinah Power Station,Catagunya / Liapootah / Wayatinah Power Station,Hydro,TAS1,173.7,-42.3763,146.5099,GA Major Power Stations: Liapootah (manual match)
+PUMP2,"Wivenhoe Power Station, unit PUMP2",Wivenhoe Power Station,Hydro,QLD1,240.0,-27.37221,152.63203,GA Major Power Stations: Wivenhoe Hydroelectric
+MRTLSWF1,Mortlake South Wind Farm,Mortlake South Wind Farm,Wind,VIC1,157.5,-38.14676,142.85287,GA Major Power Stations: Mortlake South Wind Farm
+CAPTL_WF,Capital Wind Farm,Capital Wind Farm,Wind,NSW1,140.0,-35.1595,149.52264,GA Major Power Stations: Capital Hill Wind Farm (manual match)
+CLRKCWF1,"Clarke Creek Wind Farm, unit CLRKCWF1",Clarke Creek Wind Farm,Wind,QLD1,345.5,-22.8207,149.40397,"GA Substations: Broadsound (connection substation, approximate)"
+SNB02,"Supernode BESS, unit SNB02",Supernode BESS,Battery,QLD1,337.4,-27.32354,152.9701,"GA Substations: South Pine (connection substation, approximate)"
+TARALGA1,Taralga Wind Farm,Taralga Wind Farm,Wind,NSW1,106.8,-34.43143,149.86519,GA Major Power Stations: Taralga Wind Farm
+CTHLWF1,Cattle Hill Wind Farm,Cattle Hill Wind Farm,Wind,TAS1,148.0,-42.14961,146.72393,GA Major Power Stations: Cattle Hill Wind Farm
+LDBESS1,Liddell Battery Energy Storage System,Liddell Battery Energy Storage System,Battery,NSW1,755.08,-32.37125,150.97758,GA Major Power Stations: Liddell
+BALDHWF1,Bald Hills Wind Farm,Bald Hills Wind Farm,Wind,VIC1,106.6,-38.74679,145.94929,GA Major Power Stations: Bald Hill Wind Farm (manual match)
+SNOWSTH1,Snowtown South Wind Farm,Snowtown South Wind Farm,Wind,SA1,126.0,-33.83015,138.11845,GA Major Power Stations: Snowtown Wind Farm South
+KIAMSF1,Kiamal Solar Farm,Kiamal Solar Farm,Solar,VIC1,239.0,-35.0297,142.29424,GA Major Power Stations: Kiamal Solar Farm
+SAPHWF1,Sapphire Wind Farm,Sapphire Wind Farm,Wind,NSW1,270.0,-29.69971,151.41195,GA Major Power Stations: Sapphire Wind Farm
+PORTWF,Portland Wind Farm,Portland Wind Farm,Wind,VIC1,148.0,-38.41199,141.54301,GA Major Power Stations: Cape Nelson South Wind Farm (manual match)
+YARWUN_1,Yarwun Power Station,Yarwun Power Station,Gas,QLD1,154.0,-23.83063,151.15194,GA Major Power Stations: Yarwun
+DUNDWF3,"Dundonnell Wind Farm, unit DUNDWF3",Dundonnell Wind Farm,Wind,VIC1,121.0,-37.86569,142.95231,GA Major Power Stations: Dunndonnell Wind Farm (manual match)
+NEWENSF1,"New England Solar Farm, unit NEWENSF1",New England Solar Farm,Solar,NSW1,235.0,-30.62543,151.61779,GA Major Power Stations: New England Solar Farm
+SUNRSF1,SUNRAYSIA SF,SUNRAYSIA SF,Solar,NSW1,228.0,-34.79344,143.51228,GA Major Power Stations: Sunraysia Solar Farm
+UPPTUMUT,Tumut Power Station,Tumut Power Station,Hydro,NSW1,616.0,-35.95172,148.36372,GA Major Power Stations: Tumut 1 (Upper Tumut) (manual match)
+BOCORWF1,Boco Rock Wind Farm,Boco Rock Wind Farm,Wind,NSW1,113.18,-36.5763,149.12673,GA Major Power Stations: Boco Rock
+TARRALEA,Tarraleah Power Station,Tarraleah Power Station,Hydro,TAS1,90.0,-42.30119,146.45716,GA Major Power Stations: Tarraleah
+COLUMSF1,Columboola Solar Farm,Columboola Solar Farm,Solar,QLD1,217.0,-26.63588,150.28236,GA Major Power Stations: Columboola Solar Farm
+WATERLWF,Waterloo Wind Farm,Waterloo Wind Farm,Wind,SA1,130.8,-34.00101,138.91094,GA Major Power Stations: Waterloo Wind Farm
+LIMOSF11,Limondale Solar Farm 1,Limondale Solar Farm 1,Solar,NSW1,275.0,-34.77157,143.51436,GA Major Power Stations: Limondale Solar Farm
+NEWENSF2,"New England Solar Farm, unit NEWENSF2",New England Solar Farm,Solar,NSW1,235.0,-30.62543,151.61779,GA Major Power Stations: New England Solar Farm
+WOOLNTH1,Woolnorth Studland Bay / Bluff Point Wind Farm,Woolnorth Studland Bay / Bluff Point Wind Farm,Wind,TAS1,140.0,-40.71945,144.69096,GA Major Power Stations: Bluff Point (Woolnorth) Wind Farm
+GULLRWF2,"Gullen Range Wind Farm, unit GULLRWF2",Gullen Range Wind Farm,Wind,NSW1,110.0,-34.69036,149.48412,GA Major Power Stations: Gullen Range Wind Farm
+EDENVSF1,Edenvale Solar Park,Edenvale Solar Park,Solar,QLD1,180.0,-26.9314,150.58215,GA Major Power Stations: Edenvale Solar Farm
+CRWARP1,Carwarp Solar Farm,Carwarp Solar Farm,Solar,VIC1,186.0,-34.29183,142.23933,"GA Substations: Red Cliffs (connection substation, approximate)"
+MTGELWF1,Mt Gellibrand Wind Farm,Mt Gellibrand Wind Farm,Wind,VIC1,138.0,-38.25868,143.80195,GA Major Power Stations: Mt Gellibrand Wind Farm
+DUNDWF1,"Dundonnell Wind Farm, unit DUNDWF1",Dundonnell Wind Farm,Wind,VIC1,168.0,-37.86569,142.95231,GA Major Power Stations: Dunndonnell Wind Farm (manual match)
+SNOWNTH1,Snowtown Wind Farm Stage 2 North,Snowtown Wind Farm Stage 2 North,Wind,SA1,144.0,-33.71394,138.14018,GA Major Power Stations: Snowtown Wind Farm North
+TARBESS1,Tarong BESS,Tarong BESS,Battery,QLD1,393.0,-26.78575,151.91717,GA Major Power Stations: Tarong
+LIMBESS1,Limondale Battery,Limondale Battery,Battery,NSW1,141.0,-34.77157,143.51436,GA Major Power Stations: Limondale Solar Farm
+COOPGWF1,Coopers Gap Wind Farm,Coopers Gap Wind Farm,Wind,QLD1,452.0,-26.7337,151.47486,GA Major Power Stations: Coopers Gap
+COLEASF1,Coleambally Solar Farm,Coleambally Solar Farm,Solar,NSW1,180.0,-34.74343,145.9534,GA Major Power Stations: Coleambally Solar Farm
+MERCER01,Mt Mercer Wind Farm,Mt Mercer Wind Farm,Wind,VIC1,131.2,-37.83169,143.8892,GA Major Power Stations: Mt Mercer Wind Farm
+WAMBOWF1,Wambo Wind Farm 1,Wambo Wind Farm 1,Wind,QLD1,252.0,-26.77069,151.71154,"GA Substations: Halys (connection substation, approximate)"
+BRYB2WF2,Berrybank 2 Wind Farm,Berrybank 2 Wind Farm,Wind,VIC1,109.0,-37.88634,143.45355,GA Major Power Stations: Berrybank Wind Farm
+WDBESS2,Western Downs Battery Energy Storage System (BESS),Western Downs Battery Energy Storage System (BESS),Battery,QLD1,269.8,-26.95217,150.69364,GA Major Power Stations: Western Downs
+SWANBBF1,Swanbank BESS,Swanbank BESS,Battery,QLD1,331.2,-27.65536,152.81794,GA Major Power Stations: Swanbank E (manual match)
+LKBONNY2,Lake Bonney Stage 2 Windfarm,Lake Bonney Stage 2 Windfarm,Wind,SA1,159.0,-37.81488,140.41951,GA Major Power Stations: Lake Bonney Stage 2 Wind Farm
+SNOWTWN1,Snowtown Wind Farm Units 1 And 47,Snowtown Wind Farm Units 1 And 47,Wind,SA1,99.0,-33.71394,138.14018,GA Major Power Stations: Snowtown Wind Farm North
+SNB01,"Supernode BESS, unit SNB01",Supernode BESS,Battery,QLD1,337.4,-27.32354,152.9701,"GA Substations: South Pine (connection substation, approximate)"
+WRWF1,White Rock Wind Farm,White Rock Wind Farm,Wind,NSW1,175.0,-29.76217,151.54436,GA Major Power Stations: White Rock Wind Farm (manual match)
+SHOAL1,Shoalhaven Starches Cogeneration Plant,Shoalhaven Starches Cogeneration Plant,Gas,NSW1,54.0,-34.89054,150.59229,"GA Substations: Shoalhaven (connection substation, approximate)"
+WDBESS1,Western Downs Battery Energy Storage System,Western Downs Battery Energy Storage System,Battery,QLD1,272.48,-26.95217,150.69364,GA Major Power Stations: Western Downs
+PPCCGT,Pelican Point Power Station,Pelican Point Power Station,Gas,SA1,478.0,-34.76496,138.50533,GA Major Power Stations: Pelican Point
+BLUEGSF1,Bluegrass Hybrid,Bluegrass Hybrid,Solar,QLD1,183.0,-26.69217,150.50322,GA Major Power Stations: Bluegrass Solar Farm
+LGAPWF1,"Lincoln Gap Wind Farm, unit LGAPWF1",Lincoln Gap Wind Farm,Wind,SA1,126.0,-32.56449,137.5572,GA Major Power Stations: Lincoln Gap
+GORDON,Gordon Power Station,Gordon Power Station,Hydro,TAS1,432.0,-42.74051,145.98284,GA Major Power Stations: Gordon
+WLWLSF1,Walla Walla Solar Farm 1,Walla Walla Solar Farm 1,Solar,NSW1,201.6,-35.7387,146.94594,GA Major Power Stations: Walla Walla Solar Farm
+FISHER,Fisher Power Station,Fisher Power Station,Hydro,TAS1,43.2,-41.67318,146.26869,GA Major Power Stations: Fisher
+W/HOE#2,"Wivenhoe Power Station, unit W/HOE#2",Wivenhoe Power Station,Hydro,QLD1,285.0,-27.37221,152.63203,GA Major Power Stations: Wivenhoe Hydroelectric
+PIONEER,Pioneer Sugar Mill,Pioneer Sugar Mill,Bioenergy,QLD1,68.0,-19.55745,147.33081,GA Major Power Stations: Pioneer Sugar Mill
+WOODLWN1,Woodlawn Wind Farm,Woodlawn Wind Farm,Wind,NSW1,48.3,-35.08605,149.57161,GA Major Power Stations: Woodlawn Wind Farm
+OAKLAND1,Oaklands Hill Wind Farm,Oaklands Hill Wind Farm,Wind,VIC1,67.0,-37.68705,142.54673,GA Major Power Stations: Oakland Hills Wind Farm (manual match)
+WLWLSF2,Walla Walla Solar Farm 2,Walla Walla Solar Farm 2,Solar,NSW1,201.6,-35.7387,146.94594,GA Major Power Stations: Walla Walla Solar Farm
+HD1WF1,Hawkesdale Wind Farm,Hawkesdale Wind Farm,Wind,VIC1,96.6,,,unplaced
+BULGANA1,"Bulgana Green Power Hub, unit BULGANA1",Bulgana Green Power Hub,Wind,VIC1,204.0,-37.11806,142.96251,GA Major Power Stations: Bulgana  Wind Farm
+HDWF3,Hornsdale Wind Farm 3,Hornsdale Wind Farm 3,Wind,SA1,112.0,-33.04283,138.55622,GA Major Power Stations: Hornsdale Wind Farm
+BRNDBES1,Brendale BESS,Brendale BESS,Battery,QLD1,215.0,-27.32577,152.97084,"GA Substations: Brendale (connection substation, approximate)"
+HDWF1,Hornsdale Wind Farm,Hornsdale Wind Farm,Wind,SA1,102.4,-33.04283,138.55622,GA Major Power Stations: Hornsdale Wind Farm
+GUNNING1,Gunning Wind Farm,Gunning Wind Farm,Wind,NSW1,46.5,-34.6971,149.3834,GA Major Power Stations: Gunning
+MUWAWF2,Murra Warra Wind Farm Stage 2,Murra Warra Wind Farm Stage 2,Wind,VIC1,209.0,-36.43325,142.3182,GA Major Power Stations: Murra Warra Wind Farm
+WAUBRAWF,Waubra Wind Farm,Waubra Wind Farm,Wind,VIC1,192.0,-37.35745,143.60374,GA Major Power Stations: Waubra Wind Farm
+GREENB1,Greenbank BESS,Greenbank BESS,Battery,QLD1,259.2,-27.73226,152.95638,"GA Substations: Greenbank (connection substation, approximate)"
+GRANWF1,Granville Harbour Wind Farm,Granville Harbour Wind Farm,Wind,TAS1,110.0,-41.77831,145.06523,GA Major Power Stations: Granville Harbour Wind Farm
+MTMILLAR,Mt Millar Wind Farm,Mt Millar Wind Farm,Wind,SA1,70.0,-33.6255,136.7039,GA Major Power Stations: Mount Millar Wind Farm
+KARSF1,Karadoc Solar Farm,Karadoc Solar Farm,Solar,VIC1,104.0,-34.41541,142.2521,GA Major Power Stations: Karadoc Solar Farm
+MOUSF1,Moura Solar Farm,Moura Solar Farm,Solar,QLD1,99.0,-24.51036,150.07725,GA Major Power Stations: Moura Solar Farm
+BANGOWF1,Bango 973 Wind Farm,Bango 973 Wind Farm,Wind,NSW1,159.0,-34.56491,148.82924,GA Major Power Stations: Bango Wind Farm
+DDSF1,Darling Downs Solar Farm,Darling Downs Solar Farm,Solar,QLD1,121.0,-27.12061,150.89392,GA Major Power Stations: Darling Downs Solar Farm
+WEMENSF1,Wemen Solar Farm,Wemen Solar Farm,Solar,VIC1,97.5,-34.78818,142.54136,GA Major Power Stations: Wemen Solar Farm
+REECE1,"Reece Power Station, unit REECE1",Reece Power Station,Hydro,TAS1,115.6,-41.72376,145.13595,GA Major Power Stations: Reece
+LGAPWF2,"Lincoln Gap Wind Farm, unit LGAPWF2",Lincoln Gap Wind Farm,Wind,SA1,86.0,-32.56449,137.5572,GA Major Power Stations: Lincoln Gap
+ARWF1,Ararat Wind Farm,Ararat Wind Farm,Wind,VIC1,241.59,-37.2385,143.07944,GA Major Power Stations: Ararat Wind Farm
+KABANWF1,Kaban Wind Farm,Kaban Wind Farm,Wind,QLD1,156.0,-17.55761,145.38207,GA Major Power Stations: Kaban Wind Farm
+HDWF2,Hornsdale Wind Farm 2,Hornsdale Wind Farm 2,Wind,SA1,102.4,-33.04283,138.55622,GA Major Power Stations: Hornsdale Wind Farm
+BRDDBES1,"Broadsound Energy Park, unit BRDDBES1",Broadsound Energy Park,Battery,QLD1,240.0,-22.8207,149.40397,"GA Substations: Broadsound (connection substation, approximate)"
+REECE2,"Reece Power Station, unit REECE2",Reece Power Station,Hydro,TAS1,115.6,-41.72376,145.13595,GA Major Power Stations: Reece
+METZSF1,Metz Solar Farm,Metz Solar Farm,Solar,NSW1,135.0,-30.51927,151.84887,GA Major Power Stations: Metz Solar Farm
+HAUGHT11,Haughton Solar Farm Stage 1,Haughton Solar Farm Stage 1,Solar,QLD1,132.0,-19.74257,147.04897,GA Major Power Stations: Haughton River Solar Farm (manual match)
+BUNGAMB1,Bungama Battery Energy Storage System,Bungama Battery Energy Storage System,Battery,SA1,217.0,-33.1954,138.06731,"GA Substations: Bungama (connection substation, approximate)"
+GPWFEST1,"Golden Plains Wind Farm East, unit GPWFEST1",Golden Plains Wind Farm East,Wind,VIC1,248.0,-37.97009,143.77798,GA Major Power Stations: Golden Plains Wind Farm - East
+ULPBESS1,Ulinda Park BESS,Ulinda Park BESS,Battery,QLD1,197.0,-26.74449,150.64518,"GA Substations: Chinchilla (connection substation, approximate)"
+BLOWERNG,Blowering Power Station,Blowering Power Station,Hydro,NSW1,80.0,-35.39859,148.24628,GA Major Power Stations: Blowering
+MEWF1,Mount Emerald Wind Farm,Mount Emerald Wind Farm,Wind,QLD1,180.0,-17.18237,145.38204,GA Major Power Stations: Mount Emerald Wind Farm
+CULLRGWF,Cullerin Range Wind Farm,Cullerin Range Wind Farm,Wind,NSW1,30.0,-34.80497,149.40014,GA Major Power Stations: Cullerin Range Wind Farm
+NEVERSF1,Nevertire Solar Farm,Nevertire Solar Farm,Solar,NSW1,132.0,-31.8251,147.71,GA Major Power Stations: Nevertire Solar Farm
+GPWFEST2,"Golden Plains Wind Farm East, unit GPWFEST2",Golden Plains Wind Farm East,Wind,VIC1,260.4,-37.97009,143.77798,GA Major Power Stations: Golden Plains Wind Farm - East
+CLRKCWF2,"Clarke Creek Wind Farm, unit CLRKCWF2",Clarke Creek Wind Farm,Wind,QLD1,103.5,-22.8207,149.40397,"GA Substations: Broadsound (connection substation, approximate)"
+BUSF1,Bundaberg Solar Farm,Bundaberg Solar Farm,Solar,QLD1,101.0,-24.91713,152.29981,"GA Substations: Bundaberg (connection substation, approximate)"
+HALLWF1,Hallett 1 Wind Farm,Hallett 1 Wind Farm,Wind,SA1,94.5,-33.33972,138.73234,GA Major Power Stations: Hallett 1 Brown Hill  Wind Farm (manual match)
+EMERASF1,Emerald Solar Park,Emerald Solar Park,Solar,QLD1,88.0,-23.50835,148.13472,GA Major Power Stations: Emerald Solar Farm (manual match)
+WINTSF1,Winton Solar Farm,Winton Solar Farm,Solar,VIC1,107.0,-36.49622,146.13117,GA Major Power Stations: Winton Solar Farm
+BANN1,Bannerton Solar Park,Bannerton Solar Park,Solar,VIC1,100.0,-34.68709,142.77865,GA Major Power Stations: Bannerton Solar Farm
+FINLYSF1,Finley Solar Farm,Finley Solar Farm,Solar,NSW1,162.36,-35.63972,145.51231,GA Major Power Stations: Finley Solar Farm
+MACKNTSH,Mackintosh Power Station,Mackintosh Power Station,Hydro,TAS1,79.9,-41.69974,145.64612,GA Major Power Stations: Mackintosh
+DULAWF1,Dulacca Wind Farm,Dulacca Wind Farm,Wind,QLD1,180.0,-26.63205,149.86602,GA Major Power Stations: Dulacca Wind Farm
+WPWF,Wattle Point Wind Farm,Wattle Point Wind Farm,Wind,SA1,90.75,-35.11034,137.70579,GA Major Power Stations: Wattle Point Wind Farm
+NBHWF1,North Brown Hill Wind Farm,North Brown Hill Wind Farm,Wind,SA1,132.3,-33.30925,138.7296,GA Major Power Stations: North Brown Hill  Wind Farm
+TRGBESS1,Terang BESS,Terang BESS,Battery,VIC1,144.4,-38.23296,142.93232,"GA Substations: Terang (connection substation, approximate)"
+BASTYAN,Bastyan Power Station,Bastyan Power Station,Hydro,TAS1,79.9,-41.73597,145.53212,GA Major Power Stations: Bastyan
+CROWLWF1,Crowlands Wind Farm,Crowlands Wind Farm,Wind,VIC1,79.95,-37.12155,143.15372,GA Major Power Stations: Crowlands Wind Farm
+BWTR1,Broadwater Power Station,Broadwater Power Station,Bioenergy,NSW1,38.0,-29.01182,153.43349,GA Major Power Stations: Broadwater
+TIB1,Torrens Island BESS,Torrens Island BESS,Battery,SA1,250.0,-34.80516,138.52263,GA Major Power Stations: Torrens Island B (manual match)
+HALLWF2,Hallett 2 Wind Farm,Hallett 2 Wind Farm,Wind,SA1,71.4,-33.52259,138.85517,GA Major Power Stations: Hallett 2 Hallet Hill  Wind Farm (manual match)
+TREVALLN,Trevallyn Power Station,Trevallyn Power Station,Hydro,TAS1,93.0,-41.42262,147.11188,GA Major Power Stations: Trevallyn
+DUNDWF2,"Dundonnell Wind Farm, unit DUNDWF2",Dundonnell Wind Farm,Wind,VIC1,46.0,-37.86569,142.95231,GA Major Power Stations: Dunndonnell Wind Farm (manual match)
+MBAHNTH,Moranbah North Waste Coal Mine Gas Power Station,Moranbah North Waste Coal Mine Gas Power Station,Gas,QLD1,63.42,-21.89664,147.95066,GA Major Power Stations: Moranbah North
+CATHROCK,Cathedral Rocks,Cathedral Rocks,Wind,SA1,66.0,-34.85085,135.58518,GA Major Power Stations: Cathedral Rocks Wind Farm
+CETHANA,Cethana Power Station,Cethana Power Station,Hydro,TAS1,85.0,-41.47872,146.13491,GA Major Power Stations: Cethana
+GESF1,Glenellen Solar Farm,Glenellen Solar Farm,Solar,NSW1,264.0,-35.92533,146.90855,"GA Substations: Jindera (connection substation, approximate)"
+HUMENSW,Hume (NSW) Hydro Power Station,Hume (NSW) Hydro Power Station,Hydro,NSW1,29.0,-36.10661,147.03263,GA Major Power Stations: Hume
+MUWAWF1,Murra Warra Wind Farm,Murra Warra Wind Farm,Wind,VIC1,231.8,-36.43325,142.3182,GA Major Power Stations: Murra Warra Wind Farm
+MOREESF1,Moree Solar Farm,Moree Solar Farm,Solar,NSW1,57.064,-29.57239,149.86074,GA Major Power Stations: Moree
+RRSF1,Ross River Solar Farm,Ross River Solar Farm,Solar,QLD1,128.0,-19.41281,146.72063,GA Major Power Stations: Ross River Solar Farm
+BANGOWF2,Bango 999 Wind Farm,Bango 999 Wind Farm,Wind,NSW1,84.8,-34.56491,148.82924,GA Major Power Stations: Bango Wind Farm
+LVES1,Latrobe Valley BESS,Latrobe Valley BESS,Battery,VIC1,140.0,-38.27309,146.39227,GA Major Power Stations: Hazelwood (manual match)
+WSTWYSF1,West Wyalong Solar Farm,West Wyalong Solar Farm,Solar,NSW1,105.0,-33.80944,147.33646,GA Major Power Stations: West Wyalong Solar Farm
+GANNSF1,Gannawarra Solar Farm,Gannawarra Solar Farm,Solar,VIC1,55.0,-35.73317,143.78039,GA Major Power Stations: Gannawarra Solar Farm
+MEADOWBK,Meadowbank Power Station,Meadowbank Power Station,Hydro,TAS1,40.0,-42.61119,146.84568,GA Major Power Stations: Meadowbank
+MANNUMB1,Mannum Battery Energy Storage System,Mannum Battery Energy Storage System,Battery,SA1,131.7,-34.91706,139.26448,"GA Substations: Mannum (connection substation, approximate)"
+STWF1,Silverton Wind Farm,Silverton Wind Farm,Wind,NSW1,198.94,-31.80657,141.26848,GA Major Power Stations: Silverton Wind Farm
+SALTCRK1,Salt Creek Wind Farm,Salt Creek Wind Farm,Wind,VIC1,54.0,-37.93071,142.77378,GA Major Power Stations: Salt Creek Wind Farm
+SMCSF1,Sun Metals Solar Farm,Sun Metals Solar Farm,Solar,QLD1,143.0,-19.33544,146.8885,GA Major Power Stations: Sun Metals Solar Farm
+PARSF1,Parkes Solar Farm,Parkes Solar Farm,Solar,NSW1,55.0,-33.10272,148.075,GA Major Power Stations: Parkes Solar Farm
+BODWF1,Bodangora Wind Farm,Bodangora Wind Farm,Wind,NSW1,113.19,-32.41459,149.0998,GA Major Power Stations: Bodangora Wind Farm
+WYASF1,Wyalong Solar Farm,Wyalong Solar Farm,Solar,NSW1,62.0,-33.80944,147.33646,GA Major Power Stations: West Wyalong Solar Farm
+SRSF1,Susan River Solar Farm,Susan River Solar Farm,Solar,QLD1,85.26,-25.42265,152.7443,GA Major Power Stations: Susan River Solar Farm
+AVLSF1,Avonlie Solar Farm,Avonlie Solar Farm,Solar,NSW1,254.1,-34.91537,146.60976,GA Major Power Stations: Avonlie
+LKBONNY1,Lake Bonney Wind Farm Stage 1,Lake Bonney Wind Farm Stage 1,Wind,SA1,80.5,-37.81488,140.41951,GA Major Power Stations: Lake Bonney Stage 2 Wind Farm
+DAYDSF1,Daydream Solar Farm,Daydream Solar Farm,Solar,QLD1,167.0,-20.4936,147.77095,GA Major Power Stations: Daydream Solar Farm
+MLWF1,Mortons Lane Wind Farm,Mortons Lane Wind Farm,Wind,VIC1,20.0,-37.83537,142.46604,GA Major Power Stations: Mortons Lane Wind Farm
+BARKIPS1,Barker Inlet Power Station,Barker Inlet Power Station,Gas,SA1,211.0,-34.80683,138.52133,GA Major Power Stations: Torrens Island A (manual match)
+HBESS1,Hazelwood Battery Energy Storage System,Hazelwood Battery Energy Storage System,Battery,VIC1,200.0,-38.27309,146.39227,GA Major Power Stations: Hazelwood
+CGBESS01,Clements Gap BESS,Clements Gap BESS,Battery,SA1,90.5,-33.50864,138.13082,GA Major Power Stations: Clements Gap Wind Farm
+GERMCRK,German Creek Power Station,German Creek Power Station,Gas,QLD1,44.976,-22.92813,148.5515,GA Major Power Stations: German Creek
+REPULSE,Repulse Power Station,Repulse Power Station,Hydro,TAS1,28.0,-42.50768,146.64697,GA Major Power Stations: Repulse
+DEVILS_G,Devils Gate Power Station,Devils Gate Power Station,Hydro,TAS1,60.0,-41.35045,146.26317,GA Major Power Stations: Devils Gate
+NESBESS1,"New England BESS, unit NESBESS1",New England BESS,Battery,NSW1,126.0,-30.62543,151.61779,GA Major Power Stations: New England Solar Farm
+SUNTPSF1,Suntop Solar Farm,Suntop Solar Farm,Solar,NSW1,175.0,-32.57927,148.82145,GA Major Power Stations: Suntop Solar Farm
+GNNDHSF1,Gunnedah Solar Farm,Gunnedah Solar Farm,Solar,NSW1,144.0,-30.95121,150.34318,GA Major Power Stations: Gunnedah Solar Farm
+CHILDSF1,Childers Solar Farm,Childers Solar Farm,Solar,QLD1,64.38,-25.29275,152.40504,GA Major Power Stations: Childers Solar Farm
+LKBONNY3,Lake Bonney Stage 3 Wind Farm,Lake Bonney Stage 3 Wind Farm,Wind,SA1,39.0,-37.81488,140.41951,GA Major Power Stations: Lake Bonney Stage 2 Wind Farm
+TORRB4,"Torrens Island Power Station, unit TORRB4",Torrens Island Power Station,Gas,SA1,200.0,-34.80683,138.52133,GA Major Power Stations: Torrens Island A
+CHYTWF1,Cherry Tree Wind Farm,Cherry Tree Wind Farm,Wind,VIC1,57.6,-37.09817,145.26602,GA Major Power Stations: Cherry Tree
+CHBESS1,"Chinchilla BESS, Units 1-80","Chinchilla BESS, Units 1-80",Battery,QLD1,134.0,-26.74449,150.64518,"GA Substations: Chinchilla (connection substation, approximate)"
+CNUNDAWF,Canunda Wind Farm,Canunda Wind Farm,Wind,SA1,46.0,-37.76024,140.40332,GA Major Power Stations: Canunda Wind Farm
+CLEMGPWF,Clements Gap Wind Farm,Clements Gap Wind Farm,Wind,SA1,57.0,-33.50864,138.13082,GA Major Power Stations: Clements Gap Wind Farm
+GUTHEGA,Guthega Power Station,Guthega Power Station,Hydro,NSW1,60.0,-36.35009,148.41353,GA Major Power Stations: Guthega
+WKIEWA1,West Kiewa Power Station,West Kiewa Power Station,Hydro,VIC1,80.0,-36.76005,147.18605,GA Major Power Stations: West Kiewa (Mount Beauty Hydro Scheme)
+YSWF1,Yaloak South Wind Farm,Yaloak South Wind Farm,Wind,VIC1,28.7,-37.72812,144.24076,GA Major Power Stations: Yaloak South Wind Farm
+SHPUMP,"Shoalhaven Power Station (Bendeela And Kangaroo Valley Power Station And Pumps), unit SHPUMP",Shoalhaven Power Station (Bendeela And Kangaroo Valley Power Station And Pumps),Hydro,NSW1,240.0,-34.72296,150.47954,GA Major Power Stations: Kangaroo Valley (Shoalhaven Scheme) (manual match)
+CHALLHWF,Challicum Hills Wind Farm,Challicum Hills Wind Farm,Wind,VIC1,52.5,-37.38978,143.11398,GA Major Power Stations: Challicum Hills Wind Farm
+YAMBUKWF,Yambuk Wind Farm,Yambuk Wind Farm,Wind,VIC1,30.0,-38.30793,142.01514,GA Major Power Stations: Yambuk Wind Farm
+GRIFSF1,Griffith Solar Farm,Griffith Solar Farm,Solar,NSW1,27.2,-34.31552,146.10942,GA Major Power Stations: Griffith Solar Farm
+GUSF1,Gunsynd Solar Farm,Gunsynd Solar Farm,Solar,QLD1,122.775,,,unplaced
+TULLYSM1,Tully Sugar Mill,Tully Sugar Mill,Bioenergy,QLD1,32.0,-17.9373,145.92666,GA Major Power Stations: Tully Sugar Mill
+WAMBOWF2,Wambo Wind Farm 2,Wambo Wind Farm 2,Wind,QLD1,254.0,-26.77069,151.71154,"GA Substations: Halys (connection substation, approximate)"
+SMTHBES1,"Smithfield Battery Energy Storage System, Units 1 - 36","Smithfield Battery Energy Storage System, Units 1 - 36",Battery,NSW1,69.4,-33.85003,150.94947,GA Major Power Stations: Smithfield Energy
+CLUNY,Cluny Power Station,Cluny Power Station,Hydro,TAS1,19.0,-42.50641,146.68117,GA Major Power Stations: Cluny
+MULWASF1,Mulwala Solar Farm,Mulwala Solar Farm,Solar,NSW1,31.0,-35.97336,145.99959,"GA Substations: Mulwala (connection substation, approximate)"
+SHGEN,"Shoalhaven Power Station (Bendeela And Kangaroo Valley Power Station And Pumps), unit SHGEN",Shoalhaven Power Station (Bendeela And Kangaroo Valley Power Station And Pumps),Hydro,NSW1,240.0,-34.72296,150.47954,GA Major Power Stations: Kangaroo Valley (Shoalhaven Scheme) (manual match)
+KIATAWF1,Kiata Wind Farm,Kiata Wind Farm,Wind,VIC1,31.05,-36.39657,141.74739,GA Major Power Stations: Kiata Wind Farm
+GSTONE4,"Gladstone Power Station, unit GSTONE4",Gladstone Power Station,Black coal,QLD1,280.0,-23.85074,151.21866,GA Major Power Stations: Gladstone
+WILLBES1,Williamsdale BESS,Williamsdale BESS,Battery,NSW1,262.0,-35.58532,149.13333,"GA Substations: Williamsdale (connection substation, approximate)"
+BLUFF1,The Bluff Wind Farm,The Bluff Wind Farm,Wind,SA1,52.5,-33.38553,138.79284,GA Major Power Stations: Hallet 5 - The Bluff
+STARHLWF,Starfish Hill Wind Farm,Starfish Hill Wind Farm,Wind,SA1,34.5,-35.57622,138.13187,GA Major Power Stations: Starfish Hill Wind Farm
+LEM_WIL,Lemonthyme / Wilmot Power Station,Lemonthyme / Wilmot Power Station,Hydro,TAS1,81.6,-41.4833,146.12508,GA Major Power Stations: Wilmot
+NUMURSF1,Numurkah Solar Farm,Numurkah Solar Farm,Solar,VIC1,112.0,-36.15924,145.47456,GA Major Power Stations: Numurkah Solar Farm
+LIMOSF21,Limondale Solar Farm 2,Limondale Solar Farm 2,Solar,NSW1,38.0,-34.77157,143.51436,GA Major Power Stations: Limondale Solar Farm
+BUTLERSG,Butlers Gorge Power Station,Butlers Gorge Power Station,Hydro,TAS1,14.4,-42.26688,146.26176,GA Major Power Stations: Butlers Gorge
+PALOONA,Paloona Power Station,Paloona Power Station,Hydro,TAS1,28.0,-41.2826,146.24897,GA Major Power Stations: Paloona
+RUGBYR1,Rugby Run Solar Farm,Rugby Run Solar Farm,Solar,QLD1,83.0,-22.14046,147.91877,GA Major Power Stations: Rugby Run Solar Farm
+WANDSF1,"Wandoan Solar Farm, unit WANDSF1",Wandoan Solar Farm,Solar,QLD1,159.0,-26.26159,149.76672,GA Major Power Stations: Wandoan South Solar
+BNGSF1,Bungala One Solar Farm,Bungala One Solar Farm,Solar,SA1,135.0,-32.41454,137.84749,GA Major Power Stations: Bungala Solar Farm
+GLRWNSF1,Glenrowan West Solar Farm,Glenrowan West Solar Farm,Solar,VIC1,132.0,-36.49864,146.13977,GA Major Power Stations: Glenrowan West Solar Farm
+RPCG,Rocky Point Cogeneration Plant,Rocky Point Cogeneration Plant,Bioenergy,QLD1,30.0,-27.73344,153.32761,GA Major Power Stations: Rocky Point Sugar Sugar Mill
+BNGSF2,Bungala Two Solar Farm,Bungala Two Solar Farm,Solar,SA1,135.0,-32.41454,137.84749,GA Major Power Stations: Bungala Solar Farm
+CLERMSF1,Clermont Solar Farm,Clermont Solar Farm,Solar,QLD1,92.5,-22.84463,147.58553,GA Major Power Stations: Clermont Solar Farm
+HAYMSF1,Hayman Solar Farm,Hayman Solar Farm,Solar,QLD1,57.75,-20.48727,147.76259,GA Major Power Stations: Hayman Solar Farm
+CSPVPS1,Collinsville Solar PV Power Station,Collinsville Solar PV Power Station,Solar,QLD1,42.0,-20.54107,147.80745,GA Major Power Stations: Collinsville Solar Farm
+CLARESF1,Clare Solar Farm,Clare Solar Farm,Solar,QLD1,110.262,-19.83976,147.21055,GA Major Power Stations: Clare Solar Farm
+BERYLSF1,Beryl Solar Farm,Beryl Solar Farm,Solar,NSW1,98.0,-32.34838,149.461,GA Major Power Stations: Beryl Solar Farm
+RUBICON,Rubicon Mountain Streams Station,Rubicon Mountain Streams Station,Hydro,VIC1,13.0,-37.32721,145.86053,GA Major Power Stations: Rubicon
+GANGARR1,Gangarri Solar Farm,Gangarri Solar Farm,Solar,QLD1,162.0,-26.2691,149.76437,GA Major Power Stations: Gangarri Solar Farm
+DIAPURWF1,Diapur Wind Farm,Diapur Wind Farm,Wind,VIC1,8.0,,,unplaced
+TB2B1,"Tailem Bend 2 Hybrid Renewable Power Station, unit TB2B1",Tailem Bend 2 Hybrid Renewable Power Station,Battery,SA1,50.0,-35.27035,139.4883,GA Major Power Stations: Tailem Bend Solar Farm
+HAMISF1,Hamilton Solar Farm,Hamilton Solar Farm,Solar,QLD1,57.5,-20.50481,147.76709,GA Major Power Stations: Hamilton Solar Farm
+MLSP1,Mugga Lane Solar Park,Mugga Lane Solar Park,Solar,NSW1,12.0,-35.39889,149.146,GA Major Power Stations: Mugga Lane Solar Park
+BULBES1,"Bulgana Green Power Hub, unit BULBES1",Bulgana Green Power Hub,Battery,VIC1,24.0,-37.11806,142.96251,GA Major Power Stations: Bulgana  Wind Farm
+MOKOSF1,Mokoan Solar Farm,Mokoan Solar Farm,Solar,VIC1,58.0,-36.49034,146.13079,GA Major Power Stations: Mokoan Solar Farm
+TBSF1,Tailem Bend Solar Project 1,Tailem Bend Solar Project 1,Solar,SA1,108.0,-35.27035,139.4883,GA Major Power Stations: Tailem Bend Solar Farm
+WHITSF1,Whitsunday Solar Farm,Whitsunday Solar Farm,Solar,QLD1,57.5,-20.49487,147.74807,GA Major Power Stations: Whitsunday Solar Farm
+ROYALLA1,Royalla Solar Farm,Royalla Solar Farm,Solar,NSW1,20.0,-35.48967,149.14348,GA Major Power Stations: Royalla Solar Farm
+GANNB1,Gannawarra Energy Storage System,Gannawarra Energy Storage System,Battery,VIC1,30.0,-35.73317,143.78039,GA Major Power Stations: Gannawarra Solar Farm
+CLOVER,Clover Power Station,Clover Power Station,Hydro,VIC1,37.5,-36.78527,147.22047,GA Major Power Stations: Clover
+TB2SF1,"Tailem Bend 2 Hybrid Renewable Power Station, unit TB2SF1",Tailem Bend 2 Hybrid Renewable Power Station,Solar,SA1,105.0,-35.27035,139.4883,GA Major Power Stations: Tailem Bend Solar Farm
+ERB02,Eraring Battery Energy Storage System 2,Eraring Battery Energy Storage System 2,Battery,NSW1,351.0,-33.06174,151.52234,GA Major Power Stations: Eraring
+WANDSF2,"Wandoan Solar Farm, unit WANDSF2",Wandoan Solar Farm,Solar,QLD1,310.0,-26.26159,149.76672,GA Major Power Stations: Wandoan South Solar
+BBTHREE1,"Bell Bay Three Power Station, unit BBTHREE1",Bell Bay Three Power Station,Gas,TAS1,35.0,-41.14288,146.903,GA Major Power Stations: Bell Bay (Bell Bay Three)
+NYNGAN1,Nyngan Solar Plant,Nyngan Solar Plant,Solar,NSW1,102.141,-31.55273,147.08536,GA Major Power Stations: Nyngan Solar Plant
+YWPS3,"Yallourn 'W' Power Station, unit YWPS3",Yallourn 'W' Power Station,Brown coal,VIC1,380.0,-38.177,146.34279,GA Major Power Stations: Yallourn
+HVWWPV1,"Happy Valley Water Treatment Plant, unit HVWWPV1",Happy Valley Water Treatment Plant,Solar,SA1,11.0,-35.05197,138.57673,"GA Substations: Happy Valley (connection substation, approximate)"
+SMFBESS1,Summerfield BESS 1,Summerfield BESS 1,Battery,SA1,153.65,,,unplaced
+SMFBESS2,Summerfield BESS 2,Summerfield BESS 2,Battery,SA1,153.65,,,unplaced
+HVWWBA1,"Happy Valley Water Treatment Plant, unit HVWWBA1",Happy Valley Water Treatment Plant,Battery,SA1,5.0,-35.05197,138.57673,"GA Substations: Happy Valley (connection substation, approximate)"
+MLB01,Mortlake Battery Energy Storage System,Mortlake Battery Energy Storage System,Battery,NSW1,440.0,,,unplaced
+CONDONG1,Condong Power Station,Condong Power Station,Bioenergy,NSW1,30.0,-28.31379,153.43412,GA Major Power Stations: Condong Sugar Mill
+BHB1,Broken Hill Battery Energy Storage System,Broken Hill Battery Energy Storage System,Battery,NSW1,66.0,-31.98628,141.42034,GA Major Power Stations: Broken Hill
+TARONG#3,"Tarong Power Station, unit TARONG#3",Tarong Power Station,Black coal,QLD1,350.0,-26.78575,151.91717,GA Major Power Stations: Tarong
+MSTUART1,"Mt Stuart Power Station, unit MSTUART1",Mt Stuart Power Station,Diesel and other,QLD1,144.0,-19.33799,146.85118,GA Major Power Stations: Mount Stuart
+STABESS1,Stanwell Battery Energy Storage System,Stanwell Battery Energy Storage System,Battery,QLD1,317.0,-23.50971,150.31947,GA Major Power Stations: Stanwell
+MSTUART2,"Mt Stuart Power Station, unit MSTUART2",Mt Stuart Power Station,Diesel and other,QLD1,144.0,-19.33799,146.85118,GA Major Power Stations: Mount Stuart
+MURRAY,Murray Power Station,Murray Power Station,Hydro,VIC1,1500.0,-36.2467,148.1901,GA Major Power Stations: Murray 1 (manual match)
+MANSLR1,Manildra solar Farm,Manildra solar Farm,Solar,NSW1,50.0,-33.17327,148.71804,GA Major Power Stations: Manildra Solar Farm
+NESBESS2,"New England BESS, unit NESBESS2",New England BESS,Battery,NSW1,126.0,-30.62543,151.61779,GA Major Power Stations: New England Solar Farm
+SWAN_E,Swanbank E Power Station,Swanbank E Power Station,Gas,QLD1,385.0,-27.65536,152.81794,GA Major Power Stations: Swanbank E
+BRAEMAR5,"Braemar 2 Power Station, unit BRAEMAR5",Braemar 2 Power Station,Gas,QLD1,173.0,-27.11092,150.90534,GA Major Power Stations: Braemar 1
+MINTARO,Mintaro Gas Turbine Station,Mintaro Gas Turbine Station,Gas,SA1,90.0,-33.90309,138.73831,GA Major Power Stations: Mintaro
+MBPS2PV1,Murray Bridge-Onkaparinga Pipeline Pumping Station No 2,Murray Bridge-Onkaparinga Pipeline Pumping Station No 2,Solar,SA1,13.75,,,unplaced
+ANGAST1,Angaston Power Station,Angaston Power Station,Diesel and other,SA1,50.0,-34.50343,139.02458,GA Major Power Stations: Angaston
+QBYNB1,Queanbeyan BESS,Queanbeyan BESS,Battery,NSW1,10.0,-35.33982,149.2169,"GA Substations: Queanbeyan (connection substation, approximate)"
+BROKENH1,Broken Hill Solar Plant,Broken Hill Solar Plant,Solar,NSW1,53.76,-31.98669,141.39155,GA Major Power Stations: Broken Hill Solar Plant
+POR01,"Port Lincoln Gas Turbine, unit POR01",Port Lincoln Gas Turbine,Diesel and other,SA1,50.0,-34.70032,135.80443,GA Major Power Stations: Port Lincoln
+LADBROK1,"Ladbroke Grove Power Station, unit LADBROK1",Ladbroke Grove Power Station,Gas,SA1,40.0,-37.45666,140.7827,GA Major Power Stations: Ladbroke Grove
+LADBROK2,"Ladbroke Grove Power Station, unit LADBROK2",Ladbroke Grove Power Station,Gas,SA1,40.0,-37.45666,140.7827,GA Major Power Stations: Ladbroke Grove
+ROWALLAN,Rowallan Power Station,Rowallan Power Station,Hydro,TAS1,10.5,-41.72951,146.2176,GA Major Power Stations: Rowallan
+DRYCGT3,"Dry Creek Gas Turbine Station, unit DRYCGT3",Dry Creek Gas Turbine Station,Gas,SA1,52.0,-34.84745,138.58177,GA Major Power Stations: Dry Creek
+LANCSF1,Lancaster Solar Farm,Lancaster Solar Farm,Solar,VIC1,94.0,,,unplaced
+BOLIVPS1,Bolivar Power Station,Bolivar Power Station,Gas,SA1,128.0,,,unplaced
+NEWGEN_KWINANA_CCG1,NewGen Kwinana,NewGen Kwinana,Gas,WEM,334.8,-32.20197,115.77283,GA Major Power Stations: Kwinana Newgen (manual match)
+BW1_BLUEWATERS_G2,Bluewaters unit 2,Bluewaters unit 2,Black coal,WEM,217,-33.33099,116.22901,GA Major Power Stations: Collie (Bluewaters) (manual match)
+BW2_BLUEWATERS_G1,Bluewaters unit 1,Bluewaters unit 1,Black coal,WEM,217,-33.33099,116.22901,GA Major Power Stations: Collie (Bluewaters) (manual match)
+YANDIN_WF1,Yandin Wind Farm,Yandin Wind Farm,Wind,WEM,211.7,-30.7685,115.64247,GA Major Power Stations: Yandin Wind Farm (manual match)
+WARRADARGE_WF1,Warradarge Wind Farm,Warradarge Wind Farm,Wind,WEM,283,-29.94312,115.47077,GA Major Power Stations: Warradarge Wind Farm (manual match)
+ALINTA_PNJ_U2,Alinta Pinjarra unit 2,Alinta Pinjarra unit 2,Gas,WEM,143,-32.64729,115.9469,GA Major Power Stations: Pinjarra Bauxite Mine And Alumina Refinery (manual match)
+ALINTA_PNJ_U1,Alinta Pinjarra unit 1,Alinta Pinjarra unit 1,Gas,WEM,143,-32.64729,115.9469,GA Major Power Stations: Pinjarra Bauxite Mine And Alumina Refinery (manual match)
+INVESTEC_COLLGAR_WF1,Collgar Wind Farm,Collgar Wind Farm,Wind,WEM,218.5,-31.54316,118.45658,GA Major Power Stations: Collgar Wind Farm (manual match)
+FLATROCKS_WF1,Flat Rocks Wind Farm,Flat Rocks Wind Farm,Wind,WEM,75.6,-33.80996,117.13514,"GA Substations: Kojonup (nearest named substation, approximate)"
+COLLIE_ESR4,Synergy Collie battery 4,Synergy Collie battery 4,Battery,WEM,500,-33.34217,116.26118,GA Major Power Stations: Collie A (manual match)
+COLLIE_ESR5,Synergy Collie battery 5,Synergy Collie battery 5,Battery,WEM,500,-33.34217,116.26118,GA Major Power Stations: Collie A (manual match)
+KWINANA_GT2,Kwinana gas turbine 2,Kwinana gas turbine 2,Gas,WEM,103.94,-32.19728,115.77539,GA Major Power Stations: Kwinana High Efficiency Gas Turbine Plant (manual match)
+EDWFMAN_WF1,Emu Downs Wind Farm,Emu Downs Wind Farm,Wind,WEM,80,-30.48818,115.37676,GA Major Power Stations: Emu Downs Wind Farm (manual match)
+ALINTA_WGP_GT,Alinta Wagerup gas turbine,Alinta Wagerup gas turbine,Gas,WEM,208,-32.916,115.91866,GA Major Power Stations: Wagerup (manual match)
+TIWEST_COG1,Tronox Kwinana cogeneration,Tronox Kwinana cogeneration,Gas,WEM,42.1,-32.19699,115.77596,GA Major Power Stations: Kwinana (manual match)
+STHRNCRS_EG,Southern Cross Energy (Goldfields),Southern Cross Energy (Goldfields),Gas,WEM,23,-31.19192,121.67409,GA Major Power Stations: Kambalda (manual match)
+MERSOLAR_PV1,Merredin Solar Farm,Merredin Solar Farm,Solar,WEM,100,-31.54134,118.22952,GA Major Power Stations: Merredin Solar Farm (manual match)
+ALINTA_WWF,Walkaway Wind Farm,Walkaway Wind Farm,Wind,WEM,89.1,-28.92284,114.92817,GA Major Power Stations: Walkaway Wind Farm (manual match)
+PERTHENERGY_KWINANA_GT1,Kwinana Swift gas turbine,Kwinana Swift gas turbine,Gas,WEM,109,-32.22424,115.77829,GA Major Power Stations: Kwinana Swift (manual match)
+MWF_MUMBIDA_WF1,Mumbida Wind Farm,Mumbida Wind Farm,Wind,WEM,55,-28.99179,114.9599,GA Major Power Stations: Mumbida Wind Farm (manual match)
+GREENOUGH_RIVER_PV1,Greenough River Solar Farm,Greenough River Solar Farm,Solar,WEM,40,-28.9043,115.11195,GA Major Power Stations: Greenough River Solar Farm (manual match)
+ALBANY_WF1,Albany Wind Farm,Albany Wind Farm,Wind,WEM,21.6,-35.06413,117.79771,GA Major Power Stations: Albany Wind Farm (manual match)
+GRASMERE_WF1,Grasmere Wind Farm,Grasmere Wind Farm,Wind,WEM,13.8,-35.05064,117.76377,GA Major Power Stations: Grasmere Wind Farm (Albany Stage Ii) (manual match)
+ALINTA_WGP_ESR1,Alinta Wagerup battery,Alinta Wagerup battery,Battery,WEM,200,-32.916,115.91866,GA Major Power Stations: Wagerup (manual match)
+TAMALA_PARK,Tamala Park landfill gas,Tamala Park landfill gas,Bioenergy,WEM,5.55,,,unplaced
+RED_HILL,Red Hill landfill gas,Red Hill landfill gas,Bioenergy,WEM,3.75,,,unplaced
+SKYFRM_MTBARKER_WF1,Mt Barker Wind Farm,Mt Barker Wind Farm,Wind,WEM,2.43,-34.60297,117.60651,"GA Substations: Mount Barker (nearest named substation, approximate)"
+COLLIE_G1,Collie Power Station,Collie Power Station,Black coal,WEM,318.3,-33.34217,116.26118,GA Major Power Stations: Collie A (manual match)
+SOUTH_CARDUP,South Cardup landfill gas,South Cardup landfill gas,Bioenergy,WEM,1.912,,,unplaced
+NEWGEN_NEERABUP_GT1,NewGen Neerabup,NewGen Neerabup,Gas,WEM,342,-31.67124,115.80216,GA Major Power Stations: Neerabup (manual match)
+BLAIRFOX_KARAKIN_WF1,Karakin Wind Farm,Karakin Wind Farm,Wind,WEM,5,,,unplaced
+BLAIRFOX_BEROSRD_WF1,Beros Road Wind Farm,Beros Road Wind Farm,Wind,WEM,9.252,,,unplaced
+HENDERSON_RENEWABLE_IG1,Henderson landfill gas,Henderson landfill gas,Bioenergy,WEM,3.192,,,unplaced
+MUNGARRA_GT1,Mungarra gas turbine 1,Mungarra gas turbine 1,Gas,WEM,40.35,-28.8893,115.11771,GA Major Power Stations: Mungarra (manual match)
+PINJAR_GT11,Pinjar gas turbine 11,Pinjar gas turbine 11,Gas,WEM,128.2,-31.55678,115.82041,GA Major Power Stations: Pinjar (manual match)
+WEST_KALGOORLIE_GT3,West Kalgoorlie gas turbine 3,West Kalgoorlie gas turbine 3,Gas,WEM,23.81,-30.78062,121.42336,GA Major Power Stations: West Kalgoorlie (manual match)
+BREMER_BAY_WF1,Bremer Bay Wind Farm,Bremer Bay Wind Farm,Wind,WEM,0.6,,,unplaced
+PINJAR_GT10,Pinjar gas turbine 10,Pinjar gas turbine 10,Gas,WEM,118.2,-31.55678,115.82041,GA Major Power Stations: Pinjar (manual match)
+PINJAR_GT9,Pinjar gas turbine 9,Pinjar gas turbine 9,Gas,WEM,118.2,-31.55678,115.82041,GA Major Power Stations: Pinjar (manual match)
+BIOGAS01,Biogas 01,Biogas 01,Bioenergy,WEM,2,,,unplaced
+MUNGARRA_GT3,Mungarra gas turbine 3,Mungarra gas turbine 3,Gas,WEM,40.86,-28.8893,115.11771,GA Major Power Stations: Mungarra (manual match)
+AMBRISOLAR_PV1,Ambri solar,Ambri solar,Solar,WEM,0.96,,,unplaced
+ALINTA_WGP_U2,Alinta Wagerup unit 2,Alinta Wagerup unit 2,Gas,WEM,208,-32.916,115.91866,GA Major Power Stations: Wagerup (manual match)
+WEST_KALGOORLIE_GT2,West Kalgoorlie gas turbine 2,West Kalgoorlie gas turbine 2,Gas,WEM,43.35,-30.78062,121.42336,GA Major Power Stations: West Kalgoorlie (manual match)
+TESLA_GERALDTON_G1,Tesla Geraldton,Tesla Geraldton,Diesel and other,WEM,9.999,-28.76906,114.64879,"GA Substations: Geraldton (nearest named substation, approximate)"
+KEMERTON_GT11,Kemerton gas turbine 11,Kemerton gas turbine 11,Gas,WEM,155,-33.16324,115.78055,GA Major Power Stations: Kemerton (manual match)
+KEMERTON_GT12,Kemerton gas turbine 12,Kemerton gas turbine 12,Gas,WEM,155,-33.16324,115.78055,GA Major Power Stations: Kemerton (manual match)
+TESLA_KEMERTON_G1,Tesla Kemerton,Tesla Kemerton,Diesel and other,WEM,9.999,-33.16324,115.78055,GA Major Power Stations: Kemerton (manual match)
+TESLA_NORTHAM_G1,Tesla Northam,Tesla Northam,Diesel and other,WEM,9.999,,,unplaced
+PINJAR_GT1,Pinjar gas turbine 1,Pinjar gas turbine 1,Gas,WEM,40.35,-31.55678,115.82041,GA Major Power Stations: Pinjar (manual match)
+PINJAR_GT2,Pinjar gas turbine 2,Pinjar gas turbine 2,Gas,WEM,40.35,-31.55678,115.82041,GA Major Power Stations: Pinjar (manual match)
+PRK_AG,Parkeston,Parkeston,Gas,WEM,68,-30.7378,121.50655,GA Major Power Stations: Kalgoorlie (Parkeston) (manual match)
+ROOFTOP_NSW1,"Rooftop solar, NSW (AEMO estimate)",Rooftop solar NSW,Rooftop solar,NSW1,,-33.8688,151.2093,"Placed at Sydney (regional total, not a site)"
+ROOFTOP_QLD1,"Rooftop solar, QLD (AEMO estimate)",Rooftop solar QLD,Rooftop solar,QLD1,,-27.4698,153.0251,"Placed at Brisbane (regional total, not a site)"
+ROOFTOP_VIC1,"Rooftop solar, VIC (AEMO estimate)",Rooftop solar VIC,Rooftop solar,VIC1,,-37.8136,144.9631,"Placed at Melbourne (regional total, not a site)"
+ROOFTOP_SA1,"Rooftop solar, SA (AEMO estimate)",Rooftop solar SA,Rooftop solar,SA1,,-34.9285,138.6007,"Placed at Adelaide (regional total, not a site)"
+ROOFTOP_TAS1,"Rooftop solar, TAS (AEMO estimate)",Rooftop solar TAS,Rooftop solar,TAS1,,-42.8821,147.3272,"Placed at Hobart (regional total, not a site)"
+ROOFTOP_WEM,"Rooftop solar, WA SWIS (AEMO estimate)",Rooftop solar WA,Rooftop solar,WEM,,-31.9523,115.8613,"Placed at Perth (SWIS total, not a site)"

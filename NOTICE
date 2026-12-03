@@ -1,0 +1,28 @@
+Australia's electricity over a real 24 hours: Saturday 19 September 2026, every 5 minutes.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+A replay of what was recorded on one past day, not live and not a forecast.
+
+CODE
+  The notebook and the scripts are licensed under the MIT licence (LICENSE).
+
+DATA WE MADE
+  data/units.csv, data/series.csv, data/interconnectors.csv, data/interconnector_series.csv, data/regions.csv,
+  data/transmission.geojson, data/numbers.json and the visuals are licensed under Creative Commons Attribution 4.0
+  International (LICENSE-DATA). Please credit: "Australia's electricity over a real 24 hours: Plotlay
+  (getplotlay.com), from AEMO and Geoscience Australia data". They are made from the sources below, whose credits
+  also apply.
+  data/units_osm_places.csv holds the units placed from OpenStreetMap and is available under the Open Database
+  License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). (c) OpenStreetMap contributors.
+
+SOURCES
+  Electricity market data: Australian Energy Market Operator (AEMO), NEMWeb (Dispatch SCADA, DispatchIS, rooftop PV
+    actual, MMS Data Model, Registration and Exemption List) and AEMO WA Wholesale Electricity Market data, used under
+    AEMO's Copyright Permissions, which allow use for any purpose with attribution. Rooftop solar values are AEMO
+    estimates. The record figure: AEMO Quarterly Energy Dynamics Q3 2026, section 2.4.3.
+  Power stations, substations and transmission lines: Geoscience Australia, Electricity Infrastructure,
+    (c) Commonwealth of Australia (Geoscience Australia) 2026, CC BY 4.0. GA records OpenStreetMap as the attribute
+    source for some lines (attr_source_osm in transmission.geojson).
+  Some station places: (c) OpenStreetMap contributors, ODbL 1.0.
+
+Independent work using published data, not endorsed by AEMO or Geoscience Australia.

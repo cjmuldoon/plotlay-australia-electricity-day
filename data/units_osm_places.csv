@@ -1,0 +1,107 @@
+key,name,station,fuel,region,capacity_mw,lat,lng,location_source
+STOCKYD1,Stockyard Hill Wind Farm,Stockyard Hill Wind Farm,Wind,VIC1,531.0,-37.54981,143.33786,OpenStreetMap (ODbL): Stockyard Hill Wind Farm relation/12815258
+COLWF01,Collector Wind Farm 1,Collector Wind Farm 1,Wind,NSW1,226.0,-34.85802,149.38591,OpenStreetMap (ODbL): Collector Wind Farm way/1331938742
+WELNSF1,Wellington North Solar Farm,Wellington North Solar Farm,Solar,NSW1,436.0,-32.49664,148.95745,OpenStreetMap (ODbL): Wellington North Solar Farm way/1010640605
+GPWFWST1,"Golden Plains Wind Farm West, unit GPWFWST1",Golden Plains Wind Farm West,Wind,VIC1,266.0,-37.96385,143.77829,OpenStreetMap (ODbL): Golden Plains Wind Farm Stage 1 relation/21195629
+STUBSF1,Stubbo Solar Farm 1,Stubbo Solar Farm 1,Solar,NSW1,255.0,-32.24598,149.57884,OpenStreetMap (ODbL): Stubbo Solar Farm relation/17728463
+GOESF1,Goorambat East Solar Farm,Goorambat East Solar Farm,Solar,VIC1,348.6,-36.43136,145.92579,OpenStreetMap (ODbL): Goorambat East Ssolar Farm way/1441528831
+STUBSF2,Stubbo Solar Farm 2,Stubbo Solar Farm 2,Solar,NSW1,248.0,-32.24598,149.57884,OpenStreetMap (ODbL): Stubbo Solar Farm relation/17728463
+GSWF1A,Goyder South Wind Farm 1A,Goyder South Wind Farm 1A,Wind,SA1,209.0,-33.79579,138.94417,OpenStreetMap (ODbL): Goyder South Stage 1 Wind Farm relation/17843267
+MREHA3,Melbourne Renewable Energy Hub Connection A3,Melbourne Renewable Energy Hub Connection A3,Battery,VIC1,215.4,-37.66909,144.73349,OpenStreetMap (ODbL): Melbourne Renewable Energy Hub way/1352805396
+GSWF1B1,Goyder South Wind Farm 1B,Goyder South Wind Farm 1B,Wind,SA1,203.0,-33.79579,138.94417,OpenStreetMap (ODbL): Goyder South Stage 1 Wind Farm relation/17843267
+CRURWF1,Crudine Ridge Wind Farm,Crudine Ridge Wind Farm,Wind,NSW1,141.0,-32.91024,149.6774,OpenStreetMap (ODbL): Crudine Ridge Wind Farm relation/14254673
+PAREPW1,"Port Augusta Renewable Energy Park, unit PAREPW1",Port Augusta Renewable Energy Park,Wind,SA1,210.0,-32.5982,137.90419,OpenStreetMap (ODbL): Port Augusta Renewable Energy Park Wind Farm relation/12767276
+DARLSF1,Darlington Point Solar Farm,Darlington Point Solar Farm,Solar,NSW1,324.0,-34.64923,146.06318,OpenStreetMap (ODbL): Darlington Point Solar Farm way/706999783
+CROOKWF2,Crookwell 2 Wind Farm,Crookwell 2 Wind Farm,Wind,NSW1,96.04,-34.51704,149.54228,OpenStreetMap (ODbL): Crookwell Wind Farm relation/9700375
+GPWFWST2,"Golden Plains Wind Farm West, unit GPWFWST2",Golden Plains Wind Farm West,Wind,VIC1,310.0,-37.96385,143.77829,OpenStreetMap (ODbL): Golden Plains Wind Farm Stage 1 relation/21195629
+CROOKWF3,Crookwell 3 Wind Farm,Crookwell 3 Wind Farm,Wind,NSW1,57.0,-34.51704,149.54228,OpenStreetMap (ODbL): Crookwell Wind Farm relation/9700375
+MREHA1,Melbourne Renewable Energy Hub Connection A1,Melbourne Renewable Energy Hub Connection A1,Battery,VIC1,215.8,-37.66909,144.73349,OpenStreetMap (ODbL): Melbourne Renewable Energy Hub way/1352805396
+GLENSF1,Glenrowan Solar Farm,Glenrowan Solar Farm,Solar,VIC1,126.0,-36.49321,146.15725,OpenStreetMap (ODbL): Glenrowan West Solar Farm relation/12769363
+WELLSF1,Wellington Solar Farm,Wellington Solar Farm,Solar,NSW1,216.0,-32.51548,148.95526,OpenStreetMap (ODbL): Wellington Solar Farm relation/12789236
+YENDWF1,Yendon Wind Farm,Yendon Wind Farm,Wind,VIC1,144.4,-37.62634,144.03055,OpenStreetMap (ODbL): Lal Lal (Yendon) Wind Farm relation/10054299
+BLYTHB1,Blyth Battery Energy Storage System,Blyth Battery Energy Storage System,Battery,SA1,281.0,-33.84919,138.4052,OpenStreetMap (ODbL): Blyth Battery way/1537619847
+VBB1,Victorian Big Battery,Victorian Big Battery,Battery,VIC1,360.0,-38.03825,144.29046,OpenStreetMap (ODbL): Victoria Big Battery way/968682032
+RANGEB1,Rangebank BESS,Rangebank BESS,Battery,VIC1,260.0,-38.08546,145.25999,OpenStreetMap (ODbL): Rangebank BESS way/1294703081
+MREHA2,Melbourne Renewable Energy Hub Connection A2,Melbourne Renewable Energy Hub Connection A2,Battery,VIC1,215.8,-37.66909,144.73349,OpenStreetMap (ODbL): Melbourne Renewable Energy Hub way/1352805396
+KESSB1,Koorangie Energy Storage System,Koorangie Energy Storage System,Battery,VIC1,185.0,-35.72661,143.75229,OpenStreetMap (ODbL): Koorangie Energy Storage System way/1547702997
+BOMENSF1,Bomen Solar Farm,Bomen Solar Farm,Solar,NSW1,121.0,-35.04753,147.44109,OpenStreetMap (ODbL): Bomen Solar Farm relation/12774603
+WGWF1,Willogoleche Wind Farm,Willogoleche Wind Farm,Wind,SA1,122.0,-33.41536,138.8462,OpenStreetMap (ODbL): Willogoleche Wind Farm relation/12814833
+TEMPB1,Templers Battery Energy Storage System,Templers Battery Energy Storage System,Battery,SA1,138.0,-34.4615,138.77292,OpenStreetMap (ODbL): Templers BESS way/1301922802
+MUCRKSF1,Munna Creek Solar Farm,Munna Creek Solar Farm,Solar,QLD1,154.0,-25.87489,152.43535,OpenStreetMap (ODbL): Munna Creek Solar Farm way/1304062723
+HILLSTN1,Hillston Sun Farm,Hillston Sun Farm,Solar,NSW1,110.0,-33.53401,145.52239,OpenStreetMap (ODbL): Hillston Sun Farm way/954204783
+FLYCRKWF,Flyers Creek Wind Farm,Flyers Creek Wind Farm,Wind,NSW1,145.0,-33.55311,149.08264,OpenStreetMap (ODbL): Flyers Creek Wind Farm relation/17776158
+ELAINWF1,Elaine Wind Farm,Elaine Wind Farm,Wind,VIC1,83.6,-37.75742,143.99819,OpenStreetMap (ODbL): Lal Lal (Elaine) Wind Farm relation/12770988
+KEPWF1,"Kennedy Energy Park, unit KEPWF1",Kennedy Energy Park,Wind,QLD1,43.0,-20.92712,144.36763,OpenStreetMap (ODbL): Kennedy Energy Park Wind Farm relation/12797385
+CAPBES1,Capital Battery,Capital Battery,Battery,NSW1,125.0,-35.33826,149.21554,OpenStreetMap (ODbL): Capital Battery way/1289037737
+CUSF1,Culcairn Solar Farm,Culcairn Solar Farm,Solar,NSW1,466.0,-35.70597,146.96241,OpenStreetMap (ODbL): Culcairn Solar Farm way/1304066718
+SEBSF1,Sebastopol Solar Farm,Sebastopol Solar Farm,Solar,NSW1,110.0,-34.60998,147.5592,OpenStreetMap (ODbL): Sebastopol Solar Farm way/958397278
+WAGGNSF1,Wagga North Solar Farm,Wagga North Solar Farm,Solar,NSW1,55.0,-35.07087,147.43925,OpenStreetMap (ODbL): Wagga Wagga Solar Farm way/948711059
+YATSF1,Yatpool Solar Farm,Yatpool Solar Farm,Solar,VIC1,94.0,-34.39645,142.17376,OpenStreetMap (ODbL): Yatpool Solar Farm way/948341077
+GOONSF1,Goonumbla Solar Farm,Goonumbla Solar Farm,Solar,NSW1,85.0,-33.11,148.09058,OpenStreetMap (ODbL): Goonumbla Solar Farm way/948343172
+JEMALNG1,Jemalong Solar Project,Jemalong Solar Project,Solar,NSW1,55.0,-33.40554,147.6444,OpenStreetMap (ODbL): Jemalong Solar Farm relation/12627476
+WANDB1,Wandoan Battery Energy Storage System (BESS),Wandoan Battery Energy Storage System (BESS),Battery,QLD1,123.0,-26.26152,149.76594,OpenStreetMap (ODbL): Wandoan South Battery Energy Storage System relation/15526383
+HPR1,Hornsdale Power Reserve,Hornsdale Power Reserve,Battery,SA1,150.0,-33.0865,138.51875,OpenStreetMap (ODbL): Hornsdale Power Reserve relation/11985017
+KINGASF1,Kingaroy Solar Farm,Kingaroy Solar Farm,Solar,QLD1,47.0,-26.53897,151.88223,OpenStreetMap (ODbL): Kingaroy Solar Farm way/1384729011
+RIVNB2,Riverena Energy Storage System 2,Riverena Energy Storage System 2,Battery,NSW1,65.0,-34.64635,146.03502,OpenStreetMap (ODbL): Riverina Energy Storage System way/1302379772
+CRWASF1,Corowa Solar Farm,Corowa Solar Farm,Solar,NSW1,36.0,-35.98021,146.35959,OpenStreetMap (ODbL): Corowa Solar Farm way/948950448
+RESS1,Riverina Energy Storage System 1,Riverina Energy Storage System 1,Battery,NSW1,80.0,-34.64635,146.03502,OpenStreetMap (ODbL): Riverina Energy Storage System way/1302379772
+JUNEESF1,Junee Solar Farm,Junee Solar Farm,Solar,NSW1,36.0,-34.81397,147.57154,OpenStreetMap (ODbL): Junee Solar Farm way/1049653087
+MOLNGSF1,Molong Solar Farm,Molong Solar Farm,Solar,NSW1,36.0,-33.08981,148.9122,OpenStreetMap (ODbL): Molong Solar Farm way/948634829
+BBATTERY1,Bouldercombe Battery Project,Bouldercombe Battery Project,Battery,QLD1,67.0,-23.53525,150.48906,OpenStreetMap (ODbL): Bouldercombe Battery way/1154174848
+WALGRV1,Wallgrove BESS 1,Wallgrove BESS 1,Battery,NSW1,50.0,-33.81392,150.83081,OpenStreetMap (ODbL): Wallgrove Battery way/1207218272
+WOOLGSF1,Woolooga Solar Farm,Woolooga Solar Farm,Solar,QLD1,222.5,-26.07598,152.43547,OpenStreetMap (ODbL): Woolooga Solar Farm way/996181578
+WRSF1,White Rock Solar Farm,White Rock Solar Farm,Solar,NSW1,22.0,-29.76425,151.55308,OpenStreetMap (ODbL): White Rock Solar Farm way/698045659
+YARANSF1,Yarranlea Solar Farm,Yarranlea Solar Farm,Solar,QLD1,121.0,-27.70949,151.5324,OpenStreetMap (ODbL): Yarranlea Solar Farm relation/12771217
+QPSFB1,"Quorn Park Solar Hybrid, unit QPSFB1",Quorn Park Solar Hybrid,Solar,NSW1,96.0,-33.0796,148.09029,OpenStreetMap (ODbL): Quorn Park Solar Farm way/1378872767
+DPNTB1,Darlington Point Energy Storage System,Darlington Point Energy Storage System,Battery,NSW1,25.0,-34.64701,146.03524,OpenStreetMap (ODbL): Darlington Point Energy Storage System way/1302379773
+KSP1,Kidston Solar Project Phase One,Kidston Solar Project Phase One,Solar,QLD1,50.0,-18.88952,144.1423,OpenStreetMap (ODbL): Kidston Solar Farm way/798877583
+QPSFB2,"Quorn Park Solar Hybrid, unit QPSFB2",Quorn Park Solar Hybrid,Battery,NSW1,27.0,-33.0796,148.09029,OpenStreetMap (ODbL): Quorn Park Solar Farm way/1378872767
+MIDDLSF1,Middlemount Solar Farm,Middlemount Solar Farm,Solar,QLD1,30.0,-22.82355,148.71898,OpenStreetMap (ODbL): Middlemount Solar Farm way/948338587
+LILYSF1,Lilyvale Solar Farm,Lilyvale Solar Farm,Solar,QLD1,118.0,-23.08411,148.42629,OpenStreetMap (ODbL): Lilyvale Solar Farm way/948582471
+HUGSF1,Hughenden Solar Farm,Hughenden Solar Farm,Solar,QLD1,20.97,-20.85499,144.18606,OpenStreetMap (ODbL): Hughenden Solar Farm way/949579598
+GIRGSF,Girgarre Solar Farm,Girgarre Solar Farm,Solar,VIC1,93.31,-36.41039,144.98676,OpenStreetMap (ODbL): Girgarre Solar Farm 2 way/1050964708
+LBB1,Lake Bonney BESS1,Lake Bonney BESS1,Battery,SA1,25.0,-37.73898,140.38681,OpenStreetMap (ODbL): Lake Bonney Battery way/948580926
+OAKEY2SF,Oakey 2 Solar Farm,Oakey 2 Solar Farm,Solar,QLD1,65.0,-27.41105,151.6521,OpenStreetMap (ODbL): Oakey Solar Farm way/800721964
+OAKEY1SF,Oakey 1 Solar Farm,Oakey 1 Solar Farm,Solar,QLD1,30.0,-27.41105,151.6521,OpenStreetMap (ODbL): Oakey Solar Farm way/800721964
+COHUNSF1,Cohuna Solar Farm,Cohuna Solar Farm,Solar,VIC1,31.0,-35.88681,144.2178,OpenStreetMap (ODbL): Cohuna Solar Farm relation/12789144
+MARYRSF1,Maryrorough Solar Farm,Maryrorough Solar Farm,Solar,QLD1,33.0,-27.70817,151.54625,OpenStreetMap (ODbL): Maryrorough Solar Farm way/948385222
+BALB1,Ballarat Battery Energy Storage System,Ballarat Battery Energy Storage System,Battery,VIC1,30.0,-37.5676,143.91989,OpenStreetMap (ODbL): Ballarat Energy Storage System way/729800387
+WNSF1,Wangaratta Solar Farm,Wangaratta Solar Farm,Solar,VIC1,26.4,-36.32443,146.3656,OpenStreetMap (ODbL): Wangaratta Solar Farm way/1547710194
+MAPS3PV1,"Mannum - Adelaide Pipeline Pumping Station No 3, PV Units 1-6","Mannum - Adelaide Pipeline Pumping Station No 3, PV Units 1-6",Solar,SA1,16.5,-35.08622,139.26225,OpenStreetMap (ODbL): Mannum Solar Farm Stage 1 way/1049867291
+BARCSF1,Barcaldine Solar Farm,Barcaldine Solar Farm,Solar,QLD1,20.0,-23.548,145.31874,OpenStreetMap (ODbL): Barcaldine Solar Farm way/545959604
+GULLRSF1,Gullen Range Solar Farm,Gullen Range Solar Farm,Solar,NSW1,10.0,-34.60651,149.45533,OpenStreetMap (ODbL): Gullen Range Wind Farm relation/7762672
+ADPBA1,"Adelaide Desalination Plant, unit ADPBA1",Adelaide Desalination Plant,Battery,SA1,7.76,-35.09963,138.4827,OpenStreetMap (ODbL): Adelaide Desalination Plant Solar Farm relation/12798948
+LRSF1,Longreach Solar Farm,Longreach Solar Farm,Solar,QLD1,17.0,-23.44655,144.35915,OpenStreetMap (ODbL): Longreach Solar Farm way/949567927
+PAREPS1,"Port Augusta Renewable Energy Park, unit PAREPS1",Port Augusta Renewable Energy Park,Solar,SA1,99.0,-32.55722,137.8589,OpenStreetMap (ODbL): Port Augusta Renewable Energy Park Solar Farm relation/12767275
+PIBESS1,Phillip Island BESS,Phillip Island BESS,Battery,VIC1,7.0,-38.4849,145.23822,OpenStreetMap (ODbL): Phillip Island Battery way/1180349950
+MANNSF2,Mannum 2 Solar Farm,Mannum 2 Solar Farm,Solar,SA1,37.0,-35.08622,139.26225,OpenStreetMap (ODbL): Mannum Solar Farm Stage 1 way/1049867291
+WARWSF1,Warwick Solar Farm 1,Warwick Solar Farm 1,Solar,QLD1,39.0,-28.18335,152.07126,OpenStreetMap (ODbL): Warwick Solar Farm way/1020772874
+KERNGSP1,Kerang Solar Plant,Kerang Solar Plant,Solar,VIC1,37.0,-35.77721,143.94126,OpenStreetMap (ODbL): Kerang Green Switch Solar Power way/1360860740
+DALNTH1,Dalrymple North BESS,Dalrymple North BESS,Battery,SA1,30.0,-34.93395,137.74353,OpenStreetMap (ODbL): Dalrymple BESS way/711568924
+BOWWPV1,"Bolivar Waste Water Treatment Plant, unit BOWWPV1",Bolivar Waste Water Treatment Plant,Solar,SA1,8.25,-34.77208,138.57982,OpenStreetMap (ODbL): Bolivar Wastewater Treatment Plant Solar Farm relation/12798958
+WARWSF2,Warwick Solar Farm 2,Warwick Solar Farm 2,Solar,QLD1,39.0,-28.18335,152.07126,OpenStreetMap (ODbL): Warwick Solar Farm way/1020772874
+MRNBESS1,Mornington BESS,Mornington BESS,Battery,VIC1,336.0,-38.26946,145.20447,OpenStreetMap (ODbL): Mornington Battery Energy Storage System way/1547706921
+MAPS2PV1,"Mannum - Adelaide Pipeline Pumping Station No 2, PV Units 1-6","Mannum - Adelaide Pipeline Pumping Station No 2, PV Units 1-6",Solar,SA1,16.5,-35.08622,139.26225,OpenStreetMap (ODbL): Mannum Solar Farm Stage 1 way/1049867291
+BOWWBA1,"Bolivar Waste Water Treatment Plant, unit BOWWBA1",Bolivar Waste Water Treatment Plant,Battery,SA1,3.0,-34.77208,138.57982,OpenStreetMap (ODbL): Bolivar Wastewater Treatment Plant Solar Farm relation/12798958
+WOOLES1,Woolooga BESS,Woolooga BESS,Battery,QLD1,280.0,-26.07598,152.43547,OpenStreetMap (ODbL): Woolooga Solar Farm way/996181578
+CBWWBA1,Christies Beach Wastewater Treatment Plant,Christies Beach Wastewater Treatment Plant,Battery,SA1,2.16,-35.12446,138.47229,OpenStreetMap (ODbL): Christies Beach Wastewater Treatment Plant Solar Farm relation/12798956
+KEPSF1,"Kennedy Energy Park, unit KEPSF1",Kennedy Energy Park,Solar,QLD1,16.0,-20.87491,144.42048,OpenStreetMap (ODbL): Kennedy Energy Park Solar Farm way/949583032
+ADPPV1,"Adelaide Desalination Plant, unit ADPPV1",Adelaide Desalination Plant,Solar,SA1,24.75,-35.09963,138.4827,OpenStreetMap (ODbL): Adelaide Desalination Plant Solar Farm relation/12798948
+PLBESS1,Pine Lodge BESS,Pine Lodge BESS,Battery,VIC1,344.4,-36.41182,145.54841,OpenStreetMap (ODbL): Pine Lodge Solar Farm way/1446392217
+KEPBG1,Kennedy Energy Park Battery,Kennedy Energy Park Battery,Battery,QLD1,2.0,-20.8738,144.41277,OpenStreetMap (ODbL): Kennedy Energy Park Battery way/949583039
+MWPS4PV1,Morgan-Whyalla Pipeline Pumping Station No 4,Morgan-Whyalla Pipeline Pumping Station No 4,Solar,SA1,5.5,-33.97357,139.19349,OpenStreetMap (ODbL): Morgan-Whyalla Pipeline Pumping Station No 3 Solar Farm way/983912336
+MWPS1PV1,Morgan-Whyalla Pipeline Pumping Station No 1,Morgan-Whyalla Pipeline Pumping Station No 1,Solar,SA1,5.5,-33.97357,139.19349,OpenStreetMap (ODbL): Morgan-Whyalla Pipeline Pumping Station No 3 Solar Farm way/983912336
+MWPS3PV1,Morgan-Whyalla Pipeline Pumping Station No 3,Morgan-Whyalla Pipeline Pumping Station No 3,Solar,SA1,7.5,-33.97357,139.19349,OpenStreetMap (ODbL): Morgan-Whyalla Pipeline Pumping Station No 3 Solar Farm way/983912336
+MCKAY1,Bogong / Mackay Power Station,Bogong / Mackay Power Station,Hydro,VIC1,300.0,-36.80536,147.22797,OpenStreetMap (ODbL): Bogong Power Station way/202081250
+MWPS2PV1,Morgan-Whyalla Pipeline Pumping Station No 2,Morgan-Whyalla Pipeline Pumping Station No 2,Solar,SA1,5.5,-33.97357,139.19349,OpenStreetMap (ODbL): Morgan-Whyalla Pipeline Pumping Station No 3 Solar Farm way/983912336
+BADGINGARRA_WF1,Badgingarra Wind Farm,Badgingarra Wind Farm,Wind,WEM,130,-30.40388,115.3286,OpenStreetMap (ODbL): Badgingarra Wind Farm relation/12802463
+COLLIE_BESS2,Neoen Collie Battery 2,Neoen Collie Battery 2,Battery,WEM,600,-33.33686,116.26125,OpenStreetMap (ODbL): Collie Battery way/1363506366
+COLLIE_ESR1,Neoen Collie Battery 1,Neoen Collie Battery 1,Battery,WEM,400,-33.33686,116.26125,OpenStreetMap (ODbL): Collie Battery way/1363506366
+KWINANA_ESR2,Synergy Kwinana battery 2,Synergy Kwinana battery 2,Battery,WEM,450,-32.20246,115.77845,OpenStreetMap (ODbL): Kwinana BESS 2 way/1315308558
+PHOENIX_KWINANA_WTE_G1,Kwinana Waste to Energy,Kwinana Waste to Energy,Bioenergy,WEM,43,-32.2102,115.77851,OpenStreetMap (ODbL): Kwinana Waste to Energy Plant way/1200039894
+KWINANA_ESR1,Synergy Kwinana battery 1,Synergy Kwinana battery 1,Battery,WEM,200,-32.19855,115.77853,OpenStreetMap (ODbL): Kwinana BESS 1 way/1363502077
+SBSOLAR1_CUNDERDIN_PV1,Cunderdin Solar Farm,Cunderdin Solar Farm,Solar,WEM,100,-31.65579,117.27635,OpenStreetMap (ODbL): Cunderdin Solar Farm way/1304058312
+NORTHAM_SF_PV1,Northam Solar Farm,Northam Solar Farm,Solar,WEM,9.8,-31.6519,116.71136,OpenStreetMap (ODbL): Northam Solar Farm way/1344907059
+BLAIRFOX_WESTHILLS_WF3,West Hills Wind Farm,West Hills Wind Farm,Wind,WEM,8.85,-30.86887,115.39273,OpenStreetMap (ODbL): Sumich West Hills Wind Farm relation/16730769
+DCWL_DENMARK_WF1,Denmark Community Wind Farm,Denmark Community Wind Farm,Wind,WEM,1.44,-35.03619,117.31994,OpenStreetMap (ODbL): Denmark Community Windfarm relation/16391544
+KALBARRI_WF1,Kalbarri Wind Farm,Kalbarri Wind Farm,Wind,WEM,1.6,-27.89963,114.19452,OpenStreetMap (ODbL): Kalbarri Wind Farm relation/16391603

@@ -1,0 +1,179 @@
+{
+  "day": "2026-09-19",
+  "time_convention": "NEM market time (AEST, UTC+10), interval end; 288 stops 2026-09-19T00:05 to 2026-09-20T00:00; WEM shifted +2 h",
+  "total_output_incl_rooftop_gw": {
+    "max": 35.7,
+    "max_time": "2026-09-19T12:30",
+    "min": 20.7,
+    "min_time": "2026-09-19T04:40"
+  },
+  "total_output_excl_rooftop_gw": {
+    "max": 25.3,
+    "max_time": "2026-09-19T18:45",
+    "min": 16.7,
+    "min_time": "2026-09-19T14:05"
+  },
+  "total_definition": "Sum of positive output of every unit in series.csv (NEM + WEM). Battery charging and pump loads are not output and are left out of the total. Incl rooftop adds the AEMO rooftop PV estimates (NEM regions + WA SWIS).",
+  "energy_gwh_by_fuel_nem_plus_wem": {
+    "Black coal": 192.35,
+    "Wind": 136.08,
+    "Rooftop solar": 129.86,
+    "Solar": 60.73,
+    "Brown coal": 51.75,
+    "Battery": 21.99,
+    "Gas": 21.14,
+    "Hydro": 19.26,
+    "Bioenergy": 2.99,
+    "Diesel and other": 0.03
+  },
+  "energy_share_by_fuel_pct": {
+    "Black coal": 30.2,
+    "Wind": 21.4,
+    "Rooftop solar": 20.4,
+    "Solar": 9.5,
+    "Brown coal": 8.1,
+    "Battery": 3.5,
+    "Gas": 3.3,
+    "Hydro": 3.0,
+    "Bioenergy": 0.5,
+    "Diesel and other": 0.0
+  },
+  "renewable_definition": "AEMO QED Q3 2026 footnote 31: renewable generation and storage = grid-scale wind and solar, hydro (including pumped hydro), biomass, battery discharge and distributed PV; total generation = large-scale generation + estimated distributed PV. We follow it: Wind + Solar + Hydro + Bioenergy + Battery (discharge only) + Rooftop solar, over all positive output plus rooftop. AEMO computes it half-hourly.",
+  "nem_renewable_share_max_half_hour": {
+    "pct": 80.3,
+    "half_hour_ending": "2026-09-19T12:30",
+    "rooftop_pct": 52.0,
+    "grid_solar_pct": 16.4,
+    "wind_pct": 10.9,
+    "coal_pct": 18.9,
+    "gas_pct": 0.7
+  },
+  "nem_renewable_share_min_half_hour": {
+    "pct": 35.8,
+    "half_hour_ending": "2026-09-20T00:00"
+  },
+  "nem_renewable_share_max_5min": {
+    "pct": 80.5,
+    "time": "2026-09-19T12:30",
+    "note": "Rooftop values are half-hourly, repeated onto 5-minute stops"
+  },
+  "nem_plus_wem_renewable_share_max_5min": {
+    "pct": 79.9,
+    "time": "2026-09-19T12:15"
+  },
+  "official_record": {
+    "source": "AEMO Quarterly Energy Dynamics Q3 2026, section 2.4.3",
+    "pct": 80.4,
+    "half_hour_ending": "2026-09-19T12:30",
+    "rooftop_pct": 51.8,
+    "grid_solar_pct": 16.4,
+    "wind_pct": 11.2
+  },
+  "battery_charging_nem": {
+    "max_half_hour_mw": 4404.1,
+    "half_hour_ending": "2026-09-19T13:00",
+    "max_5min_mw": 4671.4,
+    "time_5min": "2026-09-19T12:45",
+    "half_hour_ending_1230_mw": 4290.9,
+    "max_half_hour_discharge_mw": 4599.3,
+    "max_half_hour_discharge_ending": "2026-09-19T19:00",
+    "official_discharge_record": "AEMO QED Q3 2026: peak battery discharge record 4,616 MW, half-hour ending 18:30 on 23 August 2026 (not this day)",
+    "official": "AEMO QED Q3 2026: peak battery charging 4,414 MW, half-hour ending 12:30 on 19 September 2026 (record)"
+  },
+  "evening_peak": {
+    "time": "2026-09-19T18:45",
+    "definition": "Highest NEM TOTALDEMAND (sum of five regions) between 16:00 and 22:00",
+    "nem_totaldemand_mw": 22690.7,
+    "nem_output_incl_rooftop_mw": 23225.4,
+    "coal_share_pct": 53.2,
+    "gas_share_pct": 1.4,
+    "hydro_share_pct": 8.8,
+    "wind_share_pct": 16.3,
+    "battery_discharge_share_pct": 20.0,
+    "renewable_share_pct": 45.5,
+    "battery_discharge_mw": 4647.7
+  },
+  "midday_vs_evening_coal_mw": {
+    "at_record_half_hour": 6129.1,
+    "at_evening_peak": 12347.6
+  },
+  "sa_totaldemand_min": {
+    "mw": -61.8,
+    "time": "2026-09-19T13:30",
+    "official": "AEMO QED Q3 2026: South Australia new Q3 minimum operational demand of -38 MW, half-hour ending 13:30 on Saturday 19 September (half-hourly operational demand, a slightly different measure from 5-minute TOTALDEMAND)"
+  },
+  "wem": {
+    "max_output_incl_rooftop_mw": 3471.2,
+    "renewable_share_max_5min_pct": 78.3,
+    "operational_demand_min_mw": 1646.0,
+    "operational_demand_max_mw": 2461.3
+  },
+  "interconnectors": {
+    "N-Q-MNSP1": {
+      "largest_flow_mw": 97.0,
+      "largest_flow_time": "2026-09-19T07:25",
+      "largest_flow_limit_in_that_direction_mw": 97.0,
+      "least_headroom_mw": 0.0,
+      "least_headroom_time": "2026-09-19T06:55",
+      "least_headroom_flow_mw": 78.3,
+      "least_headroom_limit_mw": 78.3,
+      "intervals_within_1mw_of_limit": 108,
+      "note": "Headroom and at-limit counts ignore intervals with flow under 10 MW (a zero limit with zero flow is not congestion)"
+    },
+    "NSW1-QLD1": {
+      "largest_flow_mw": -718.0,
+      "largest_flow_time": "2026-09-19T11:35",
+      "largest_flow_limit_in_that_direction_mw": -718.0,
+      "least_headroom_mw": 0.0,
+      "least_headroom_time": "2026-09-19T09:20",
+      "least_headroom_flow_mw": -658.4,
+      "least_headroom_limit_mw": -658.4,
+      "intervals_within_1mw_of_limit": 2,
+      "note": "Headroom and at-limit counts ignore intervals with flow under 10 MW (a zero limit with zero flow is not congestion)"
+    },
+    "T-V-MNSP1": {
+      "largest_flow_mw": -436.4,
+      "largest_flow_time": "2026-09-19T09:40",
+      "largest_flow_limit_in_that_direction_mw": -436.4,
+      "least_headroom_mw": 0.0,
+      "least_headroom_time": "2026-09-19T00:05",
+      "least_headroom_flow_mw": -175.6,
+      "least_headroom_limit_mw": -175.6,
+      "intervals_within_1mw_of_limit": 122,
+      "note": "Headroom and at-limit counts ignore intervals with flow under 10 MW (a zero limit with zero flow is not congestion)"
+    },
+    "V-S-MNSP1": {
+      "largest_flow_mw": 162.2,
+      "largest_flow_time": "2026-09-19T07:00",
+      "largest_flow_limit_in_that_direction_mw": 162.2,
+      "least_headroom_mw": 0.0,
+      "least_headroom_time": "2026-09-19T01:25",
+      "least_headroom_flow_mw": -98.0,
+      "least_headroom_limit_mw": -98.0,
+      "intervals_within_1mw_of_limit": 172,
+      "note": "Headroom and at-limit counts ignore intervals with flow under 10 MW (a zero limit with zero flow is not congestion)"
+    },
+    "V-SA": {
+      "largest_flow_mw": -626.1,
+      "largest_flow_time": "2026-09-19T23:45",
+      "largest_flow_limit_in_that_direction_mw": -665.6,
+      "least_headroom_mw": 0.0,
+      "least_headroom_time": "2026-09-19T00:20",
+      "least_headroom_flow_mw": 94.7,
+      "least_headroom_limit_mw": 94.7,
+      "intervals_within_1mw_of_limit": 75,
+      "note": "Headroom and at-limit counts ignore intervals with flow under 10 MW (a zero limit with zero flow is not congestion)"
+    },
+    "VIC1-NSW1": {
+      "largest_flow_mw": 938.1,
+      "largest_flow_time": "2026-09-19T01:25",
+      "largest_flow_limit_in_that_direction_mw": 938.1,
+      "least_headroom_mw": -2.0,
+      "least_headroom_time": "2026-09-19T05:35",
+      "least_headroom_flow_mw": 892.7,
+      "least_headroom_limit_mw": 890.7,
+      "intervals_within_1mw_of_limit": 95,
+      "note": "Headroom and at-limit counts ignore intervals with flow under 10 MW (a zero limit with zero flow is not congestion)"
+    }
+  }
+}
