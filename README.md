@@ -13,6 +13,8 @@ states, and AEMO's rooftop solar estimates.
 - Output peaked at **35.7 GW** (NEM and SWIS, with rooftop solar) at 12:30, with batteries and pumps taking in 5.8 GW.
 - At the evening peak, 18:45, coal was 53% of NEM supply and batteries sent out **4.6 GW**, a fifth of it.
 - Over the day: 636 GWh, black coal 30.2%, wind 21.4%, rooftop solar 20.4%, solar farms 9.5%, brown coal 8.1%.
+- South Australia at 13:30: rooftop solar sent out an estimated 1,913 MW, 83% of the 2,316 MW made in the state;
+  its batteries took in 623 MW, and AEMO reports grid demand of -38 MW for the half hour ending 13:30.
 
 Showcase page: https://www.getplotlay.com/showcase/australia-electricity-day/
 The example in Plotlay: https://app.plotlay.io/?example=australia-electricity-day
@@ -24,7 +26,7 @@ The example in Plotlay: https://app.plotlay.io/?example=australia-electricity-da
 - `python/australia_electricity_day.ipynb`: a narrated notebook that recomputes AEMO's renewable share half-hourly from
   these files and charts the mix, the batteries and the interconnectors.
 - `scripts/`: the Python that built `data/` from AEMO's and Geoscience Australia's files.
-- `visuals/`: pictures from Plotlay, 16:9 and 1:1.
+- `visuals/`: pictures from Plotlay, 16:9 and 1:1, including `sa_midday_*` (South Australia at 13:30).
 
 ## Read it carefully
 
